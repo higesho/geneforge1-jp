@@ -1,0 +1,10556 @@
+[
+{
+"en": "Shaper",
+"ja": "シェイパー",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shapers",
+"ja": "シェイパー",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sholai",
+"ja": "ショーライ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sucia Island",
+"ja": "スーシア島",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Trajkov",
+"ja": "トラジコフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Geneforge",
+"ja": "ジーンフォージ",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Takers",
+"ja": "奪取派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kazg",
+"ja": "カズグ",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Awakened",
+"ja": "覚醒派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Pentil",
+"ja": "ペンティル",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Vakkiri",
+"ja": "ヴァッキリ",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Barred",
+"ja": "禁制",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Obeyers",
+"ja": "従順派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gnorrel",
+"ja": "ノーレル",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Goettsch",
+"ja": "ゲッチ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Level",
+"ja": "レベル",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Taker",
+"ja": "奪取派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ellhrah",
+"ja": "エルラー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaping",
+"ja": "創造術",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "At Level 3:",
+"ja": "レベル3：",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Danette",
+"ja": "ダネット",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ascended",
+"ja": "昇華者",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Corata",
+"ja": "コラータ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rydell",
+"ja": "ライデル",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sucia",
+"ja": "スーシア",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Obeyer",
+"ja": "従順派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Swanwick",
+"ja": "スワンウィック",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Masha",
+"ja": "マーシャ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Oroboros",
+"ja": "オロボロス",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kantre",
+"ja": "カントレ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Research Core",
+"ja": "研究中枢",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Astrov",
+"ja": "アストロフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mechanics",
+"ja": "機械操作",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mind Swanwick",
+"ja": "頭脳スワンウィック",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Yu",
+"ja": "ユー",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Guardian",
+"ja": "ガーディアン",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Watchhill",
+"ja": "見張りの丘",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Blade",
+"ja": "ブレイド",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Control Four",
+"ja": "制御4号",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Refuge",
+"ja": "隠れ里",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Agent",
+"ja": "エージェント",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Island",
+"ja": "島",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Janus",
+"ja": "ヤヌス",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Key",
+"ja": "鍵",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Feral Servile",
+"ja": "野生のサーヴァイル",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Terrestia",
+"ja": "テレスティア",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Thrackerzod",
+"ja": "スラッカーゾッド",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arixy",
+"ja": "アリクシー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Defniel",
+"ja": "デフニエル",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Alonzo",
+"ja": "アロンゾ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "At Level 7:",
+"ja": "レベル7：",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Crag Valley",
+"ja": "岩山の谷",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Sessina",
+"ja": "セッシーナ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Shepherd Vlish",
+"ja": "羊飼いヴリッシュ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spiral",
+"ja": "螺旋",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ascended Sessina",
+"ja": "昇華者セッシーナ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "At level 3:",
+"ja": "レベル3：",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Control Three",
+"ja": "制御3号",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Toivo",
+"ja": "トイヴォ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Anfisa",
+"ja": "アンフィーサ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mine",
+"ja": "地雷",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shaped",
+"ja": "作り出された",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sucia Isle",
+"ja": "スーシア島",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Akkat",
+"ja": "アッカト",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Flig",
+"ja": "フリグ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Guardians",
+"ja": "ガーディアン",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kevin",
+"ja": "ケヴィン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Khobar",
+"ja": "コーバー",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Nabb",
+"ja": "ナブ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Strout",
+"ja": "ストラウト",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arth",
+"ja": "アース",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Bore",
+"ja": "ボア",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Box",
+"ja": "箱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Clois",
+"ja": "クロイス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Command",
+"ja": "Command",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Crystal",
+"ja": "水晶",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Door",
+"ja": "扉",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Merchant",
+"ja": "商人",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Pixley",
+"ja": "ピクスリー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Servile Farmer",
+"ja": "サーヴァイルの農夫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "South Workshop",
+"ja": "南の工房",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Stealth",
+"ja": "隠密",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Tab",
+"ja": "Tab",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Warp",
+"ja": "ワープ",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fyora",
+"ja": "フィオラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Kurit",
+"ja": "クリット",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Magic",
+"ja": "魔法",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Quick Use",
+"ja": "クイック使用",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Settings",
+"ja": "設定",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Shaper Council",
+"ja": "シェイパー評議会",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Syros",
+"ja": "サイロス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Treplev",
+"ja": "トレープレフ",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Agents",
+"ja": "エージェント",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ascended Alonzo",
+"ja": "昇華者アロンゾ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cell",
+"ja": "監房",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Cell One",
+"ja": "第1監房",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Coale",
+"ja": "コール",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Doge",
+"ja": "ドージ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ellhrah's Keep",
+"ja": "エルラーの城塞",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Escape",
+"ja": "脱出",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ezog",
+"ja": "エゾグ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fire Shaping",
+"ja": "炎の創造術",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Firebolt",
+"ja": "火炎弾",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Gavrila",
+"ja": "ガヴリーラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ghurk",
+"ja": "グルク",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Karalta",
+"ja": "カラルタ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kau",
+"ja": "カウ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Leader Khobar",
+"ja": "指導者コーバー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Meltar",
+"ja": "メルター",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ramel",
+"ja": "ラメル",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Switch",
+"ja": "スイッチ",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Training",
+"ja": "訓練",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Vlish Shepherd",
+"ja": "ヴリッシュの羊飼い",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Workshop",
+"ja": "工房",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Agat",
+"ja": "アガト",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Battle Shaping",
+"ja": "戦闘の創造術",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Chesh",
+"ja": "チェッシュ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Demel",
+"ja": "デメル",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Eko Blade",
+"ja": "エコ・ブレイド",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Glaahk",
+"ja": "グラーク",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Guard",
+"ja": "衛兵",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Haste",
+"ja": "加速",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Journal",
+"ja": "日誌",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Krodar",
+"ja": "クロダー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Leadership",
+"ja": "統率",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Learned Pinner",
+"ja": "学師ピナー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Loga Kau",
+"ja": "ローガ・カウ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Magic Shaping",
+"ja": "魔法の創造術",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mastery",
+"ja": "熟達",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mickall",
+"ja": "ミッカル",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Proof",
+"ja": "プルーフ",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sencia",
+"ja": "センシア",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Serabryakov",
+"ja": "セレブリャコフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaping Hall",
+"ja": "創造術の間",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Shield",
+"ja": "盾",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shock",
+"ja": "ショック",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Takers of Kazg",
+"ja": "カズグの奪取派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Tamed Fyora",
+"ja": "馴らされたフィオラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Zavor",
+"ja": "ザヴォール",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Znaf",
+"ja": "ズナフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Aitch",
+"ja": "エイチ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Alpha",
+"ja": "アルファ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avdotya",
+"ja": "アヴドーチャ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Barring",
+"ja": "禁制措置",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bench",
+"ja": "長椅子",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Buron",
+"ja": "ブロン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Core",
+"ja": "中枢",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Craft",
+"ja": "工作",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Dig",
+"ja": "ディグ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Endurance",
+"ja": "持久力",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Farmer",
+"ja": "農夫",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fens",
+"ja": "沼地",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ferapont",
+"ja": "フェラポント",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Focus",
+"ja": "集中",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Gallus Meg",
+"ja": "ギャラス・メグ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gyah",
+"ja": "ギャー",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Halls",
+"ja": "広間",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Heustess",
+"ja": "ヒューステス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hew",
+"ja": "ヒュー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hiley",
+"ja": "ハイリー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hills of Jars",
+"ja": "壺の丘",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Holding",
+"ja": "収容所",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Houten",
+"ja": "ハウテン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inutile Brigand",
+"ja": "無用者の野盗",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Kazg Merchant",
+"ja": "カズグの商人",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Keep",
+"ja": "城塞",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Lamp",
+"ja": "ランプ",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Lever",
+"ja": "レバー",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Mc",
+"ja": "マク",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mickall Blade",
+"ja": "ミッカル・ブレイド",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mind",
+"ja": "頭脳",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Natley",
+"ja": "ナトリー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Northbridge",
+"ja": "北橋",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Patrol Leader",
+"ja": "巡回隊長",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Pinner",
+"ja": "ピナー",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Rawbone",
+"ja": "ロウボーン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Research",
+"ja": "研究",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Rhakkus",
+"ja": "ラッカス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rook",
+"ja": "ルーク",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ruined School",
+"ja": "廃墟の学院",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Servile Cultist",
+"ja": "サーヴァイルの信者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shape",
+"ja": "作り出す",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Shapersss",
+"ja": "シェイパーーー",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Shaping Gloves",
+"ja": "創造術の手袋",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Sholai Raider",
+"ja": "ショーライの襲撃者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sorkin",
+"ja": "ソーキン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stairs",
+"ja": "階段",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Swan",
+"ja": "スワン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Testing",
+"ja": "試練",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Thorny Wood",
+"ja": "いばらの森",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Torch",
+"ja": "たいまつ",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Tuzenbach",
+"ja": "トゥーゼンバフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Use Ability",
+"ja": "能力を使う",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Valyra",
+"ja": "ヴァリラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Abilities",
+"ja": "能力",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Acid",
+"ja": "酸",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Agility",
+"ja": "敏捷",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Alpha Construct",
+"ja": "アルファ構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Amena",
+"ja": "アメナ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Amulet",
+"ja": "護符",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Arena",
+"ja": "闘技場",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Armor",
+"ja": "防具",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ascended Oroboros",
+"ja": "昇華者オロボロス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "At level 7, gain:",
+"ja": "レベル7で習得：",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Awakened Guard",
+"ja": "覚醒派の衛兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Battle",
+"ja": "戦闘",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Blessing",
+"ja": "祝福",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blow",
+"ja": "一撃",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Brea",
+"ja": "ブレア",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Brea Dawn",
+"ja": "ブレア・ドーン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Charmed Thahd",
+"ja": "魅了されたサード",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Clakkit",
+"ja": "クラッキット",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Claw",
+"ja": "爪",
+"keep": false,
+"cat": "ability/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Control",
+"ja": "Control",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Control Rod",
+"ja": "制御棒",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Creations",
+"ja": "創造体",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Crypt Guardian",
+"ja": "墓所の守護者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crypt Pylon",
+"ja": "墓所のパイロン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Daze",
+"ja": "幻惑",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Discipline",
+"ja": "鍛錬",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ell",
+"ja": "エル",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Essence Shield",
+"ja": "エッセンスの盾",
+"keep": true,
+"cat": "ability/skill/status",
+"max_bytes": 19
+},
+{
+"en": "Faded Construct",
+"ja": "色褪せた構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Forney",
+"ja": "フォーニー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Game",
+"ja": "ゲーム",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Garnet",
+"ja": "ガーネット",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gayev",
+"ja": "ガーエフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gods",
+"ja": "神々",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Godwin",
+"ja": "ゴドウィン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Greeter Nine",
+"ja": "案内役九号",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ham",
+"ja": "ハム",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Healing Pod",
+"ja": "治癒ポッド",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Inerny",
+"ja": "イナーニー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Info Window",
+"ja": "情報ウィンドウ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Items",
+"ja": "アイテム",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ivanov",
+"ja": "イヴァノフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Jaffee",
+"ja": "ジャフィー",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Keep Merchant",
+"ja": "城塞の商人",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Lahnee",
+"ja": "ラーニー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Learned Jaffee",
+"ja": "学師ジャフィー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lietz",
+"ja": "リーツ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lily Belle",
+"ja": "リリー・ベル",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Macintosh",
+"ja": "Macintosh",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mage",
+"ja": "魔術師",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Meat",
+"ja": "肉",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Mind Erwin",
+"ja": "頭脳アーウィン",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mind Gallus Meg",
+"ja": "頭脳ギャラス・メグ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mines",
+"ja": "鉱山",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ornk",
+"ja": "オーンク",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Patrol Glaahk",
+"ja": "巡回グラーク",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Pentil Merchant",
+"ja": "ペンティルの商人",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Pentil Woods",
+"ja": "ペンティルの森",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Poryphra",
+"ja": "ポリフラ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Recovery",
+"ja": "回復",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Research Core of Sucia Island",
+"ja": "スーシア島の研究中枢",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Roster",
+"ja": "名簿",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Save Game",
+"ja": "セーブ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sear",
+"ja": "シアー",
+"keep": false,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Seerula",
+"ja": "シールーラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Servant Mind",
+"ja": "奉仕の頭脳",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Servile",
+"ja": "サーヴァイル",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shaper Records",
+"ja": "シェイパーの記録",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shrine of Defiance",
+"ja": "反逆の祠",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sleet",
+"ja": "スリート",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sniff",
+"ja": "スニフ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sofya",
+"ja": "ソフィア",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spoon",
+"ja": "スプーン",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spray Baton",
+"ja": "噴射の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Strength",
+"ja": "筋力",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Tablets",
+"ja": "書板",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Takers of Free",
+"ja": "自由の奪取派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Timo",
+"ja": "ティモ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ting",
+"ja": "ティング",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tro",
+"ja": "トロ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Veet",
+"ja": "ヴィート",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Vines D",
+"ja": "つる",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Vitality",
+"ja": "活力",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "War Chant",
+"ja": "戦いの歌",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Weapons",
+"ja": "武器",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Western Sea",
+"ja": "西の海",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Wheel",
+"ja": "車輪",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Woods",
+"ja": "森",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Wrack",
+"ja": "苦悶",
+"keep": true,
+"cat": "ability/skill/status",
+"max_bytes": 19
+},
+{
+"en": "Yu-La's Wares",
+"ja": "ユーラの品物",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Acid Shower",
+"ja": "酸の雨",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Adam",
+"ja": "アダム",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Airshock",
+"ja": "大気の衝撃",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Amphora",
+"ja": "アンフォラ",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Antlers",
+"ja": "鹿の角",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Anya",
+"ja": "アーニャ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Artila",
+"ja": "アーティラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Assassinate",
+"ja": "暗殺",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Aura",
+"ja": "オーラ",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Autosave",
+"ja": "オートセーブ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avadon Symbol",
+"ja": "アヴァドンの紋章",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Awakened of Vakkiri",
+"ja": "ヴァッキリの覚醒派",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Back",
+"ja": "戻る",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Barrel",
+"ja": "樽",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Baton",
+"ja": "棍棒",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Battle Alpha",
+"ja": "バトルアルファ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Battle Beta",
+"ja": "バトルベータ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Battle Magic",
+"ja": "戦闘魔法",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Battle Pod",
+"ja": "戦闘ポッド",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Biri",
+"ja": "ビリ",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Blade Sweep",
+"ja": "刃の薙ぎ払い",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Blade Training",
+"ja": "刃の訓練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Blessing Magic",
+"ja": "祝福魔法",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Bookshelf",
+"ja": "本棚",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Brazier",
+"ja": "かがり火台",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Brodus",
+"ja": "ブロダス",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Brodus Blade",
+"ja": "ブロダス・ブレイド",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bucket",
+"ja": "バケツ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Candle",
+"ja": "ろうそく",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Canister",
+"ja": "キャニスター",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Cauldron",
+"ja": "大釜",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Charge",
+"ja": "突撃",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Charm",
+"ja": "魅了",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chest",
+"ja": "箱",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Clawbug",
+"ja": "クローバグ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cloud of Confusion",
+"ja": "混乱の雲",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Coale's Supplies",
+"ja": "コールの雑貨店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Cockatrice",
+"ja": "コカトリス",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Combat",
+"ja": "戦闘",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Control Key",
+"ja": "制御鍵",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Council of Shapers",
+"ja": "シェイパー評議会",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Create Ornk",
+"ja": "オーンクの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Creation",
+"ja": "創造体",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Creation Hall",
+"ja": "創造体の間",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Crossed Axes",
+"ja": "交差した斧",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crossed Swords",
+"ja": "交差した剣",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crypt",
+"ja": "墓所",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Curing Pod",
+"ja": "治療ポッド",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Curse",
+"ja": "呪い",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Customs Office",
+"ja": "税関",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Dagger",
+"ja": "短剣",
+"keep": false,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Danette's Shade",
+"ja": "ダネットの亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Darian",
+"ja": "ダリアン",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Dawn",
+"ja": "ドーン",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Decanted Glaahk",
+"ja": "槽出しのグラーク",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Decanted Thahd",
+"ja": "槽出しのサード",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Defenses",
+"ja": "防衛装置",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Dern",
+"ja": "ダーン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Diarazad",
+"ja": "ディアラザド",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Dina",
+"ja": "ディナ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Discipline Wand",
+"ja": "懲罰の杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dispenser",
+"ja": "配給の頭脳",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Docks Key",
+"ja": "波止場の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Dominate",
+"ja": "支配",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Don Jonz",
+"ja": "ドン・ジョンズ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Drayk",
+"ja": "ドレイク",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Drayk Construct",
+"ja": "ドレイク構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dry Wastes",
+"ja": "乾いた荒野",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Eastern Docks",
+"ja": "東の波止場",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Elder Ornk",
+"ja": "オーンクの長老",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ellhrah's Fort",
+"ja": "エルラーの砦",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Emarshal",
+"ja": "エマーシャル",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Entrance",
+"ja": "入口",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Eroc",
+"ja": "エロック",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Essence Lances",
+"ja": "エッセンスの槍",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Essence Mastery",
+"ja": "エッセンス熟達",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Essence Pod",
+"ja": "エッセンスポッド",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Experience",
+"ja": "経験値",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Explorer",
+"ja": "探検家",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Feather",
+"ja": "羽根",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Feisty Slap Glove",
+"ja": "勝気な平手打ち手袋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fellith",
+"ja": "フェリス",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Fire",
+"ja": "炎",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Firestorm",
+"ja": "火炎の嵐",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Freeplace",
+"ja": "自由の地",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Frost",
+"ja": "冷気",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Fwee",
+"ja": "フウィー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gamma Greeter",
+"ja": "ガンマの案内役",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gamma Guardian",
+"ja": "ガンマの守護者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gloves",
+"ja": "手袋",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Godiva",
+"ja": "ゴダイヴァ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Group Heal",
+"ja": "集団治癒",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Halm",
+"ja": "ハルム",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Hasted",
+"ja": "加速",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Hay D",
+"ja": "干し草",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Heal",
+"ja": "治癒",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Healing Craft",
+"ja": "治癒術",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Health",
+"ja": "体力",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Helix Bracer",
+"ja": "螺旋の腕当て",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hudge",
+"ja": "ハッジ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ice Storm",
+"ja": "氷の嵐",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Icy Lance",
+"ja": "氷の槍",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ilya",
+"ja": "イリヤ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inerny's Kitchen",
+"ja": "イナーニーの台所",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Inner Crypt",
+"ja": "奥の墓所",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Intellect",
+"ja": "知力",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Javelin",
+"ja": "投げ槍",
+"keep": false,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Jonz",
+"ja": "ジョンズ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Junk Bag",
+"ja": "がらくた袋",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kaxen",
+"ja": "カクセン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "King",
+"ja": "キング",
+"keep": false,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Kyazo",
+"ja": "キャゾー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lahnee's Tools",
+"ja": "ラーニーの道具屋",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Land",
+"ja": "土地",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Leader",
+"ja": "指導者",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Learned Darian",
+"ja": "学師ダリアン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Learned Toivo",
+"ja": "学師トイヴォ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Load Game",
+"ja": "ロード",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Low Cool",
+"ja": "低温保存",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "MINES",
+"ja": "鉱山",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Make Creation",
+"ja": "創造体を作る",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mass Energize",
+"ja": "全体活性化",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Mass Restore",
+"ja": "全体回復",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Melee Weapons",
+"ja": "近接武器",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mental Magic",
+"ja": "精神魔法",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mica",
+"ja": "マイカ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mind Strout",
+"ja": "頭脳ストラウト",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mixing Hall",
+"ja": "調合の間",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mug",
+"ja": "ジョッキ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Narsu",
+"ja": "ナルス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Outside",
+"ja": "外の世界",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Overload",
+"ja": "過負荷",
+"keep": true,
+"cat": "ability/status",
+"max_bytes": 19
+},
+{
+"en": "Pairspirit Shade",
+"ja": "双魂の亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Pitcher",
+"ja": "水差し",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Plant",
+"ja": "植物",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Points",
+"ja": "ポイント",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Poison",
+"ja": "毒",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Poison Mist",
+"ja": "毒の霧",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Poola",
+"ja": "プーラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Potted Plant",
+"ja": "鉢植え",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Povralus",
+"ja": "ポヴララス",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Power Station",
+"ja": "動力所",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Prav",
+"ja": "プラーヴ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Protection",
+"ja": "防護",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Pylon",
+"ja": "パイロン",
+"keep": true,
+"cat": "creature/object",
+"max_bytes": 19
+},
+{
+"en": "Quick Action",
+"ja": "早業",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Quicksave",
+"ja": "クイックセーブ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Quiet Shade",
+"ja": "静かな亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Restoration Pod",
+"ja": "回復ポッド",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Road Marker",
+"ja": "里程標",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Roamer",
+"ja": "ローマー",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Servile",
+"ja": "はぐれサーヴァイル",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rosen",
+"ja": "ローゼン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rubble",
+"ja": "瓦礫",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rusty Shelf",
+"ja": "錆びた棚",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sarcophagus",
+"ja": "石棺",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Scales",
+"ja": "天秤",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Scout",
+"ja": "斥候",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sea Chest Key",
+"ja": "船箱の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Searer",
+"ja": "焼灼弾",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Secret Door",
+"ja": "隠し扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Security Storage",
+"ja": "保安倉庫",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Servant",
+"ja": "召使い",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Servile Bandit",
+"ja": "サーヴァイルの山賊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Servile Merchant",
+"ja": "サーヴァイルの商人",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Servile Sentinel",
+"ja": "サーヴァイルの番兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shade",
+"ja": "亡霊",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Shaper Danette",
+"ja": "シェイパー・ダネット",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Shapers of Sucia Island",
+"ja": "スーシア島のシェイパー",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Shelf",
+"ja": "棚",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shelves",
+"ja": "棚",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shielding Pod",
+"ja": "防護ポッド",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Sholai Guard",
+"ja": "ショーライの衛兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slow",
+"ja": "減速",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Sofya Smithy",
+"ja": "ソフィアの鍛冶屋",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Solyony",
+"ja": "ソリョーヌイ",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Speed",
+"ja": "加速",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Speed Pod",
+"ja": "加速ポッド",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Spellcraft",
+"ja": "呪文熟練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Spiderweb Software",
+"ja": "Spiderweb Software",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Stone",
+"ja": "石",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Storage",
+"ja": "倉庫",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Stunning Bash",
+"ja": "気絶の強打",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Taker Elite Guard",
+"ja": "奪取派の精鋭衛兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tek",
+"ja": "テク",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Terrestian",
+"ja": "テレスティアの",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Terror",
+"ja": "恐怖",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "Testers",
+"ja": "テスター",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Thahd",
+"ja": "サード",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Thorns",
+"ja": "棘",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tomato",
+"ja": "トマト",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tombs",
+"ja": "墳墓",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Tools",
+"ja": "道具",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Torment",
+"ja": "トーメント",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Traitor",
+"ja": "裏切り者",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Vase",
+"ja": "花瓶",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Veel",
+"ja": "ヴィール",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Vershinin",
+"ja": "ヴェルシーニン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Vlish",
+"ja": "ヴリッシュ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Wang",
+"ja": "ワン",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "War Blessing",
+"ja": "戦いの祝福",
+"keep": true,
+"cat": "ability/skill",
+"max_bytes": 19
+},
+{
+"en": "War Curse",
+"ja": "戦いの呪い",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Warped Fyora",
+"ja": "歪んだフィオラ",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Wastes",
+"ja": "荒野",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Weakness Curse",
+"ja": "衰弱の呪い",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Weapons D",
+"ja": "武器",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Webs",
+"ja": "蜘蛛の巣",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "West Workshop",
+"ja": "西の工房",
+"keep": true,
+"cat": "term in text/zone name",
+"max_bytes": 31
+},
+{
+"en": "Williams",
+"ja": "ウィリアムズ",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Wind",
+"ja": "息",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Withered Turret",
+"ja": "枯れた砲台",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Wolf",
+"ja": "ウルフ",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Wounded Beta",
+"ja": "負傷したベータ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "(Except, perhaps, for the ornk.)",
+"ja": "（オーンクは例外かもしれない。）",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "A New King Rises",
+"ja": "新たな王の誕生",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "A Sad Tale Ends",
+"ja": "悲しき物語の終わり",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "AWAKENED WISHES",
+"ja": "覚醒派の願い",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Abacus",
+"ja": "そろばん",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Acid Spit",
+"ja": "酸の唾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Acid Spray",
+"ja": "酸の噴射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Acid Thorn",
+"ja": "酸の棘",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Agent Robe",
+"ja": "エージェントのローブ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Agent Specter",
+"ja": "エージェントの幽鬼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Agent's Shelter",
+"ja": "エージェントの庇護",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Air Chrysalis",
+"ja": "大気の繭",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Airshock Crystal",
+"ja": "大気の衝撃の水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Alarm Crystal",
+"ja": "警報の水晶",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Alchemist Basin",
+"ja": "錬金術師の水盤",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Alcohol",
+"ja": "飲酒",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ale",
+"ja": "エール",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Altar",
+"ja": "祭壇",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Amazing Escape",
+"ja": "驚異の脱出",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Ammo Pile",
+"ja": "投擲物の山",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Ancient Artila",
+"ja": "古代のアーティラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Angered Shade",
+"ja": "怒れる亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Angry Cockatrice",
+"ja": "怒れるコカトリス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Anvil",
+"ja": "金床",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Arachnid Frenzy",
+"ja": "蜘蛛の狂乱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Arcane Band",
+"ja": "秘術の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Arcane Blessing",
+"ja": "秘術の祝福",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Arcane Bracers",
+"ja": "秘術の腕当て",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Arcane Curse",
+"ja": "秘術の呪い",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Archery Training",
+"ja": "弓術訓練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Arixy has more work for you.",
+"ja": "アリクシーの次の依頼",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Armor Craft",
+"ja": "防具製作",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Armor Stand",
+"ja": "鎧掛け",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Arms Merchant",
+"ja": "武器商人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arrows D",
+"ja": "矢",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Artila Skin Jerkin",
+"ja": "アーティラ革の胴着",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "At Level 6, gain Accursed Ground:",
+"ja": "レベル6で呪われた大地を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Acid Canister:",
+"ja": "レベル6で酸のキャニスターを習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Battle Frenzy:",
+"ja": "レベル6で戦闘の狂乱を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Berserk Leap:",
+"ja": "レベル6で狂戦士の跳躍を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Berserker Slash:",
+"ja": "レベル6で狂戦士の斬撃を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Call of the Frenzy:",
+"ja": "レベル6で狂乱の呼び声を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Deathblow:",
+"ja": "レベル6で必殺の一撃を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Ice Slick:",
+"ja": "レベル6で氷の床を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Recovery:",
+"ja": "レベル6で復調を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Swift Shot:",
+"ja": "レベル6で素早い一撃を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At Level 6, gain Terrifying Howl:",
+"ja": "レベル6で恐怖の遠吠えを習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Acid Shower:",
+"ja": "レベル6で酸の雨を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Assault Blessing:",
+"ja": "レベル6で強襲の祝福を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Blade Whirlwind:",
+"ja": "レベル6で刃の旋風を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Bladelash:",
+"ja": "レベル6で刃の鞭打ちを習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Bladeshield:",
+"ja": "レベル6で刃の盾を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Build Healing Pylon:",
+"ja": "レベル6で治癒のパイロン建造を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Build Razorflinger:",
+"ja": "レベル6で刃射出機建造を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Build Temporal Pylon:",
+"ja": "レベル6で時のパイロン建造を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Call Drake:",
+"ja": "レベル6で飛竜召喚を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Call Hellhound:",
+"ja": "レベル6で地獄の猟犬召喚を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Call the Storm:",
+"ja": "レベル6で嵐呼びを習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Caustic Grenade:",
+"ja": "レベル6で腐食の擲弾を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Caustic Pot:",
+"ja": "レベル6で腐食の壺を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Charged Shot:",
+"ja": "レベル6で充填射撃を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Charm Foe:",
+"ja": "レベル6で敵の魅了を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Corrupting Cloud:",
+"ja": "レベル6で腐敗の雲を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Cunning Decoy:",
+"ja": "レベル6で巧妙な囮を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Earthshatter:",
+"ja": "レベル6で大地砕きを習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Firestorm:",
+"ja": "レベル6で火炎の嵐を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Group Heal:",
+"ja": "レベル6で集団治癒を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Haste:",
+"ja": "レベル6で加速を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Icy Lance:",
+"ja": "レベル6で氷の槍を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Inferno Turret:",
+"ja": "レベル6で業火の砲台を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Netshot:",
+"ja": "レベル6で網撃ちを習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Razor Spray:",
+"ja": "レベル6で刃の散射を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Recovery:",
+"ja": "レベル6で復調を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Reflection:",
+"ja": "レベル6で反射を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Sharpshooter Spray:",
+"ja": "レベル6で狙撃手の連射を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Slow:",
+"ja": "レベル6で減速を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Spirit Charge:",
+"ja": "レベル6で精霊の突撃を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Steel Tornado:",
+"ja": "レベル6で鋼の竜巻を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Steel Wind:",
+"ja": "レベル6で鋼の風を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Stunning Bash:",
+"ja": "レベル6で気絶の強打を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "At level 6, gain Stunning Powder:",
+"ja": "レベル6で気絶の粉を習得：",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Augment Vestment",
+"ja": "増強の法衣",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Augmented Beta",
+"ja": "強化ベータ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Augmented Sholai",
+"ja": "強化ショーライ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Aura Vestment",
+"ja": "オーラの法衣",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Aura of the Grove",
+"ja": "木立のオーラ",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Bag of Meal",
+"ja": "挽き粉の袋",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bags D",
+"ja": "袋",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bags of Meal",
+"ja": "挽き粉の袋",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Barrel of Metal",
+"ja": "金属の樽",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Barrens Key",
+"ja": "荒れ地の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Basin",
+"ja": "水盤",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Basket",
+"ja": "かご",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Battle Aura Band",
+"ja": "戦闘オーラの腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Battle Charge",
+"ja": "戦闘突撃",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Battle Gamma",
+"ja": "バトルガンマ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Battle Roar",
+"ja": "戦闘の咆哮",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Beaker",
+"ja": "ビーカー",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Beast Focus",
+"ja": "獣の集中",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Bedroll",
+"ja": "寝袋",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Belchblast",
+"ja": "げっぷ砲",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bellows",
+"ja": "ふいご",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Belt",
+"ja": "ベルト",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Benttooth",
+"ja": "ベントトゥース",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bernard",
+"ja": "バーナード",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Berserk Blow",
+"ja": "狂戦士の一撃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bhargeth's Girdle",
+"ja": "バーゲスの腰帯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bigger Explosion",
+"ja": "大爆発",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Bite",
+"ja": "噛みつき",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Biting Frenzy",
+"ja": "狂乱の噛みつき",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Black Pot",
+"ja": "黒い鍋",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Blade Token",
+"ja": "刃の証",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bladeward Bug",
+"ja": "刃護の虫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Blanket",
+"ja": "毛布",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blast Crystal",
+"ja": "爆裂の水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed",
+"ja": "祝福",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Blessing of Thorns",
+"ja": "棘の祝福",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Boardgame",
+"ja": "ボードゲーム",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Boards",
+"ja": "板",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Body",
+"ja": "死体",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bold Escape",
+"ja": "大胆な脱出",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Bolt of Cloth",
+"ja": "反物",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bonding Knife",
+"ja": "絆のナイフ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bone",
+"ja": "骨",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bone Baton",
+"ja": "骨の棍棒",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Bones",
+"ja": "骨",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Book Stand",
+"ja": "書見台",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Booze Barrel D",
+"ja": "酒樽",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Borkin",
+"ja": "ボーキン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bow",
+"ja": "弓",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bowl",
+"ja": "鉢",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bowls",
+"ja": "鉢",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Box Mine",
+"ja": "箱型地雷",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bracers of the Hammer",
+"ja": "ハンマーの腕当て",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Brazier D",
+"ja": "かがり火台",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bread",
+"ja": "パン",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Brick",
+"ja": "れんが",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broken Baton",
+"ja": "折れた棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broken Pot",
+"ja": "割れた壺",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broken Sword",
+"ja": "折れた剣",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Sword",
+"ja": "青銅の剣",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broom",
+"ja": "ほうき",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Brutal Thahd",
+"ja": "凶暴なサード",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Build Blessing Pylon",
+"ja": "祝福のパイロン建造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Build Boltflinger",
+"ja": "ボルト射出機建造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Build Freezing Turret",
+"ja": "凍結砲台建造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Build Snare Turret",
+"ja": "捕縛砲台建造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Bulging Thahd",
+"ja": "膨れたサード",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bull Rush",
+"ja": "猛突進",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Burning Turret",
+"ja": "灼熱の砲台",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Buron's Key",
+"ja": "ブロンの鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Buron's Tools",
+"ja": "ブロンの道具屋",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Burrowing Worm",
+"ja": "穴掘りワーム",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bust",
+"ja": "胸像",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "CALLING THE INUTILE",
+"ja": "無用者への呼びかけ",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Call Salamander",
+"ja": "サラマンダー召喚",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Call Wolf",
+"ja": "狼召喚",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Call the Winds",
+"ja": "風呼び",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Came to Get Rich",
+"ja": "一攫千金",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Candelabra",
+"ja": "燭台",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Carnelian Gloves",
+"ja": "紅玉髄の手袋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Case",
+"ja": "ケース",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Cattails D",
+"ja": "ガマ",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Chainmail Vest",
+"ja": "鎖かたびら",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chair",
+"ja": "椅子",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Challenge",
+"ja": "挑発",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Chaotic Rainbow",
+"ja": "混沌の虹",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Charge Vestment",
+"ja": "充填の法衣",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Charge Weapons",
+"ja": "武器充填",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Charged Artila",
+"ja": "帯電アーティラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Charged Fyora",
+"ja": "帯電フィオラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Charged Vlish",
+"ja": "帯電ヴリッシュ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Charmed",
+"ja": "魅了",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Charmed Alpha",
+"ja": "魅了されたアルファ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Charmed Falchion",
+"ja": "魔法のファルシオン",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Charmed Plate",
+"ja": "魔法の板金鎧",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Charmstorm",
+"ja": "魅了の嵐",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Chief Garga",
+"ja": "ガルガ族長",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chill Wave",
+"ja": "冷気の波",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Chilling Band",
+"ja": "冷気の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chisel",
+"ja": "鑿",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chitin Armor",
+"ja": "キチンの鎧",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chris the Cryoa",
+"ja": "クライオアのクリス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Claim the Mines",
+"ja": "鉱山の制圧",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Clawbug Carapace",
+"ja": "クローバグの甲殻",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Bowl",
+"ja": "素焼きの鉢",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Cauldron",
+"ja": "素焼きの大釜",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Pot",
+"ja": "素焼きの壺",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clear Pentil Gate.",
+"ja": "ペンティル門の掃討",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Clear Watchhill.",
+"ja": "見張りの丘の掃討",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Cleaving Blade",
+"ja": "両断の刃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cleaving Claw",
+"ja": "両断の爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cloak",
+"ja": "マント",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cloth 1",
+"ja": "布",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Cloth 2",
+"ja": "布",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Club",
+"ja": "棍棒",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Coal",
+"ja": "石炭",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Coated Cloak",
+"ja": "被膜のマント",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cockatrice Prototype",
+"ja": "コカトリス試作体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cockatrice Research.",
+"ja": "コカトリスの研究",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Cockatrice Tablets",
+"ja": "コカトリスの書板",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Comb",
+"ja": "くし",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cone of Fire",
+"ja": "扇状の炎",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Ice",
+"ja": "扇状の氷",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Lightning",
+"ja": "扇状の雷",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Contact Outpost.",
+"ja": "前哨地との連絡",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Control Aura Band",
+"ja": "制御オーラの腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Control Level",
+"ja": "制御レベル",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Control Pedestal",
+"ja": "制御の台座",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Copper Disks",
+"ja": "銅の円盤",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Corata's Guardian",
+"ja": "コラータの守護者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Core Cells Key",
+"ja": "中枢監房の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Crafts Merchant",
+"ja": "工芸品商人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crag",
+"ja": "クラッグ",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crate",
+"ja": "木箱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Create Artila",
+"ja": "アーティラの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Battle Alpha",
+"ja": "バトルアルファの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Clawbug",
+"ja": "クローバグの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Cockatrice",
+"ja": "コカトリスの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Drayk",
+"ja": "ドレイクの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Fyora",
+"ja": "フィオラの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Glaahk",
+"ja": "グラークの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Roamer",
+"ja": "ローマーの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Thahd",
+"ja": "サードの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Create Vlish",
+"ja": "ヴリッシュの創造",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Crescent Shade",
+"ja": "三日月の亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cryoa",
+"ja": "クライオア",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cryodrayk",
+"ja": "クライオドレイク",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Crypt Greeter",
+"ja": "墓所の案内役",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crys Jar Use",
+"ja": "水晶の壺",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crys Jar no use",
+"ja": "水晶の壺",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crystal Box",
+"ja": "水晶の箱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crystalline Plate",
+"ja": "水晶の板金鎧",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cure",
+"ja": "治療",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cure Affliction",
+"ja": "状態異常治療",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Curing Spores",
+"ja": "治療の胞子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Curing Wave",
+"ja": "治療の波",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "DREAM OF THE TAKER",
+"ja": "奪取派の夢",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Damaged Shaping Gloves",
+"ja": "壊れた創造術の手袋",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Dancing Boots",
+"ja": "舞踏のブーツ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Danette's Belt",
+"ja": "ダネットのベルト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Danette's Cloak",
+"ja": "ダネットのマント",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dante's Guile",
+"ja": "ダンテの狡知",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dazed",
+"ja": "幻惑",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Dazestorm",
+"ja": "幻惑の嵐",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dead Sear Floor",
+"ja": "止まった灼熱床",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Deadshrub D",
+"ja": "枯れた低木",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Defensive Spines",
+"ja": "防御の棘",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Defniel's Guardian",
+"ja": "デフニエルの守護者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Desk",
+"ja": "机",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Destroy the Geneforge.",
+"ja": "ジーンフォージの破壊",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Dexterity",
+"ja": "敏捷",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Dice",
+"ja": "さいころ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Disarming Blow",
+"ja": "武器封じの一撃",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Door 1 E",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 E-W Closed",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 E-W Open",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 N",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 N-S Closed",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 N-S Open",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 S",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 W",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 E",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 E-W Closed",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 E-W Open",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 N",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 N-S Closed",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 N-S Open",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 S",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 W",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 3 E-W Closed",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 3 E-W Open",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 3 N-S Closed",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 3 N-S Open",
+"ja": "扉",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Dough",
+"ja": "パン生地",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Draining Steel",
+"ja": "吸命の刃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Drayk Flame",
+"ja": "ドレイクの炎",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Drayk Frost",
+"ja": "ドレイクのフロスト",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Drayk Ice",
+"ja": "ドレイクの氷",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Draykskin Jerkin",
+"ja": "ドレイク革の胴着",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dreet",
+"ja": "ドリート",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dried Flowers",
+"ja": "干した花",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dried Husk",
+"ja": "乾いた殻",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dried Meat",
+"ja": "干し肉",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drying Herbs D",
+"ja": "干し薬草",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Dye",
+"ja": "染料",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Earth Discipline",
+"ja": "大地の修練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Earthquake",
+"ja": "地震",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Eat Food",
+"ja": "食事",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Eee",
+"ja": "イー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Egg",
+"ja": "卵",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Eggshell",
+"ja": "卵の殻",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Eks",
+"ja": "エクス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ellhrah Bronze Key",
+"ja": "エルラーの青銅の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Ellhrah Gold Key",
+"ja": "エルラーの金の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Ellhrah Message",
+"ja": "エルラー宛ての書状",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Ellhrah's Guard",
+"ja": "エルラーの衛兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Enchanted Anvil",
+"ja": "魔法の金床",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Energy Blast",
+"ja": "エネルギー放射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Energy Breakcryst",
+"ja": "エネルギー砕晶",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Enn",
+"ja": "エン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Enrage",
+"ja": "激昂",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Enraged",
+"ja": "激昂",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Enraged Fyora",
+"ja": "激昂したフィオラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Entry Baton",
+"ja": "通行の棍棒",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Essence Armor",
+"ja": "エッセンスの鎧",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Essence Cloud",
+"ja": "エッセンスの雲",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Essence Pool",
+"ja": "エッセンスの泉",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Evasion",
+"ja": "回避",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Experienced Explorer",
+"ja": "熟練の探検家",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Experimental Glaahk",
+"ja": "実験体グラーク",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Exploding Boils",
+"ja": "破裂する腫れ物",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Fake Shaping Gloves",
+"ja": "偽の創造術の手袋",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Fancy Bowl",
+"ja": "上等な鉢",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fast Recovery",
+"ja": "高速回復",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Feisty Slap Mk. I",
+"ja": "元気なビンタMk.I",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Feisty Slap Mk. II",
+"ja": "元気なビンタMk.II",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Feisty Slap Mk. III",
+"ja": "元気なビンタMk.III",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Feisty Slap Mk. IV",
+"ja": "元気なビンタMk.IV",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Fibrous Breastplate",
+"ja": "繊維の胸当て",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fibrous Shield",
+"ja": "繊維の盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fiery Pounce",
+"ja": "炎の飛びかかり",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Fiery Ruby",
+"ja": "炎のルビー",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fiery Wand",
+"ja": "炎の杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fiery Wind",
+"ja": "炎の風",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Find Help For Astrov.",
+"ja": "アストロフの助け探し",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Find Pixley.",
+"ja": "ピクスリーの捜索",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Find Spy In Kazg.",
+"ja": "カズグの密偵探し",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Find Spy in Vakkiri.",
+"ja": "ヴァッキリの密偵探し",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Fine Cloak",
+"ja": "上等なマント",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Robe",
+"ja": "上等なローブ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Finishing What Others Started",
+"ja": "やり残しの後始末",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Fire Breath",
+"ja": "炎の息",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Fire Pillar",
+"ja": "炎の柱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Fire Spit",
+"ja": "炎の唾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "First Guardian",
+"ja": "第一の守護者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fish",
+"ja": "魚",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fishing Pole",
+"ja": "釣り竿",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Flash Charge",
+"ja": "閃光の突撃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Flash Powder",
+"ja": "閃光の粉",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Flash Shield",
+"ja": "閃光の盾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Flint and Steel",
+"ja": "火打ち石",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Focus Mastery",
+"ja": "集中熟達",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Focusing Stone",
+"ja": "集束の石",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Fork",
+"ja": "フォーク",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fragility Field",
+"ja": "脆弱化の場",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Free Trapped Takers.",
+"ja": "囚われた奪取派の解放",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Frenzy Cockatrice",
+"ja": "狂乱のコカトリス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frost Aura",
+"ja": "冷気のオーラ",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Fruit",
+"ja": "果物",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fruit Basket D",
+"ja": "果物かご",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Fruit Crate",
+"ja": "果物の木箱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Fyoraskin Cloak",
+"ja": "フィオラ革のマント",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fyoraskin Shield",
+"ja": "フィオラ革の盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gauntlets",
+"ja": "籠手",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gaze of Terror",
+"ja": "恐怖の凝視",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Girdle of Endurance",
+"ja": "持久力の腰帯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Insight",
+"ja": "洞察の腰帯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Leadership",
+"ja": "統率の腰帯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Nimbleness",
+"ja": "身軽さの腰帯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Strength",
+"ja": "筋力の腰帯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Glaahk Construct",
+"ja": "グラーク構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Glaahk Shield",
+"ja": "グラークの盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gleaming Feather",
+"ja": "輝く羽根",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Globe",
+"ja": "地球儀",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Glow Crystal",
+"ja": "光る水晶",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Goblet",
+"ja": "杯",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Bar",
+"ja": "金の延べ棒",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Disks",
+"ja": "金の円盤",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Goblet",
+"ja": "金の杯",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Ring",
+"ja": "金の指輪",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gong",
+"ja": "銅鑼",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Gray Spore Baton",
+"ja": "灰色の胞子の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Greek Jar",
+"ja": "古風な壺",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Green Biglamp",
+"ja": "緑の大ランプ",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Green Can",
+"ja": "緑の缶",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Green Spore Baton",
+"ja": "緑の胞子の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Greeter Alpha",
+"ja": "案内役アルファ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Grounded Boots",
+"ja": "絶縁のブーツ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Grounded Tunic",
+"ja": "絶縁のチュニック",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Grounding Vest",
+"ja": "絶縁のベスト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Guard Servile",
+"ja": "衛兵サーヴァイル",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Guard Spirit",
+"ja": "衛兵の霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Guardian Claymore",
+"ja": "ガーディアンのクレイモア",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Guardian Cloak",
+"ja": "ガーディアンのマント",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Guardian Roamer",
+"ja": "守護ローマー",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Guardian Specter",
+"ja": "ガーディアンの幽鬼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gyah-Ki",
+"ja": "ギャー・キ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gyath",
+"ja": "ギャス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "HELPING THE INUTILE",
+"ja": "無用者への助力",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Halberd",
+"ja": "斧槍",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ham's Supplies",
+"ja": "ハムの雑貨店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Hammer",
+"ja": "ハンマー",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hamstring",
+"ja": "腱切り",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Hardiness",
+"ja": "頑強",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Hardplate Clawbug",
+"ja": "硬殻クローバグ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hardy Cockatrice",
+"ja": "頑強なコカトリス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Harp",
+"ja": "ハープ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hatchet",
+"ja": "手斧",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Have to Learn Fast",
+"ja": "詰め込み学習",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Heal Breakcryst",
+"ja": "治癒の砕晶",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Healing Chant",
+"ja": "治癒の詠唱",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Healing Focus",
+"ja": "治癒の集中",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Healing Pool",
+"ja": "癒しの泉",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Healing Spores",
+"ja": "癒しの胞子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Healing Touch",
+"ja": "治癒の手",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Healing Wave",
+"ja": "治癒の波",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Heavy Boots",
+"ja": "重いブーツ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Herbs 1",
+"ja": "薬草",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "History Lesson",
+"ja": "歴史の授業",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Hoe",
+"ja": "くわ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Horn",
+"ja": "角",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hot Coals",
+"ja": "灼熱の炭",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Hourglass",
+"ja": "砂時計",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hunter Clawbug",
+"ja": "狩人クローバグ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "I Walk Alone",
+"ja": "孤高の道",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Ice Spray",
+"ja": "氷の噴射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Icewalls Key",
+"ja": "氷壁の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Icy Breath",
+"ja": "氷の息",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Icy Crystal",
+"ja": "氷の水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Idle Enjoyment",
+"ja": "暇つぶし",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Imprisoned Shade",
+"ja": "囚われの亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Improved Duration",
+"ja": "持続強化",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Infused Robe",
+"ja": "魔力のローブ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Inkpot",
+"ja": "インク壺",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Inn Ghost",
+"ja": "宿屋の幽霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Innate Haste",
+"ja": "生来の加速",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Intelligence",
+"ja": "知力",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Inutile Key",
+"ja": "無用者の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Inutile Villager",
+"ja": "無用者の村人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Iron Breastplate",
+"ja": "鉄の胸当て",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Clawbug",
+"ja": "鉄のクローバグ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Iron Pot",
+"ja": "鉄鍋",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Shield",
+"ja": "鉄の盾",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Sword",
+"ja": "鉄の剣",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ironward Construct",
+"ja": "鉄護の構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ivory Band",
+"ja": "象牙の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Jay",
+"ja": "ジェイ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Jeweled Wand",
+"ja": "宝石の杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Jolt",
+"ja": "電撃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Jug C D",
+"ja": "かめ",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Jug D",
+"ja": "かめ",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Junkyard Key",
+"ja": "がらくた置き場の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Kantre's Key",
+"ja": "カントレの鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Kay",
+"ja": "ケイ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Kazg Cultist",
+"ja": "カズグの信者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Kazg Key",
+"ja": "カズグの鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Kevin Williams",
+"ja": "K・ウィリアムズ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Knife",
+"ja": "ナイフ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Knockback Blow",
+"ja": "吹き飛ばし",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Kurit's Tools",
+"ja": "クリットの道具屋",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Laboratory Lamp",
+"ja": "実験用ランプ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ladder",
+"ja": "はしご",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Ladle",
+"ja": "おたま",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lamppost",
+"ja": "街灯",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Leaded Shield",
+"ja": "鉛の盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leader Rydell",
+"ja": "指導者ライデル",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Learned Dayna",
+"ja": "学師デイナ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Learned Halm",
+"ja": "学師ハルム",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Leather",
+"ja": "革",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Library Shade",
+"ja": "書庫の亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Light Source",
+"ja": "光源",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Light Stand",
+"ja": "照明台",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Lightning Discipline",
+"ja": "雷の修練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Lightning Wind",
+"ja": "雷の風",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Limb",
+"ja": "ちぎれた肢",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Linguist Under Pressure",
+"ja": "窮地の言語学者",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Living Knife",
+"ja": "生きたナイフ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Living Tool",
+"ja": "生きた道具",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Loaf of Bread",
+"ja": "パンの塊",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Locked Lever",
+"ja": "固定されたレバー",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Locker",
+"ja": "ロッカー",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Locksmith",
+"ja": "錠前術",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Loom",
+"ja": "機織り機",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "MAKING CREATIONS",
+"ja": "創造体の作り方",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Machinery",
+"ja": "機械",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Mad Thahd",
+"ja": "狂ったサード",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Maddening Aura",
+"ja": "狂気のオーラ",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Magical Mastery",
+"ja": "魔法熟達",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Major Healing Pod",
+"ja": "上級治癒ポッド",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Major Healing Spores",
+"ja": "上級癒しの胞子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Makeup",
+"ja": "化粧品",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mallet",
+"ja": "木づち",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Masha's Letter",
+"ja": "マーシャの手紙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Masked Sun",
+"ja": "仮面の太陽",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Melee Training",
+"ja": "近接訓練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Metal Bowl",
+"ja": "金属の鉢",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Metal Pot",
+"ja": "金属の鍋",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mica Band",
+"ja": "雲母の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Might Aura Band",
+"ja": "剛力オーラの腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mighty Blow",
+"ja": "渾身の一撃",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mind Nutrients",
+"ja": "頭脳の養分",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Mind Swanwick needs something else to finish its work.",
+"ja": "頭脳スワンウィックの研究の仕上げ",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Mindmaster Vlish",
+"ja": "精神支配ヴリッシュ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mine 2",
+"ja": "地雷",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Mine 3",
+"ja": "地雷",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Mine Key",
+"ja": "鉱山の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Mine Shade",
+"ja": "鉱山の亡霊",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Minetrig Crystal",
+"ja": "起爆水晶",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Mirror",
+"ja": "鏡",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Missile Weapons",
+"ja": "射撃武器",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mop",
+"ja": "モップ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "More Criticals",
+"ja": "会心増加",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mortar and Pestle",
+"ja": "乳鉢と乳棒",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Muck Pool",
+"ja": "汚泥の泉",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Murky Vat D",
+"ja": "濁った培養槽",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Mushroom",
+"ja": "キノコ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mushrooms",
+"ja": "キノコ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mysterious Raider",
+"ja": "謎の襲撃者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "NOTES ON COMBAT",
+"ja": "戦闘の心得",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Nature Mastery",
+"ja": "自然熟達",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Nest",
+"ja": "巣",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Net",
+"ja": "網",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Nice Pot D",
+"ja": "上等な壺",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Nimble Aura Band",
+"ja": "俊敏オーラの腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "No More Pencils",
+"ja": "鉛筆よ、さらば",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Novice Explorer",
+"ja": "駆け出しの探検家",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Null Blast",
+"ja": "虚無の爆風",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "OBEYER'S REMINDER",
+"ja": "従順派の戒め",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Obelisk",
+"ja": "オベリスク",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Odd Art",
+"ja": "奇妙な美術品",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Odd Spiky Silver Orb",
+"ja": "とげのある奇妙な銀の球",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Odd Spiky Steel Orb",
+"ja": "とげのある奇妙な鋼の球",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Oozing Belt",
+"ja": "粘液のベルト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Open Ham's Box.",
+"ja": "ハムの箱の開封",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Orb Shade",
+"ja": "宝珠の亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ornk Lord",
+"ja": "オーンクの君主",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ornkskin Gauntlets",
+"ja": "オーンク革の籠手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Outsider Key",
+"ja": "よそ者の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Oven",
+"ja": "かまど",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pacification Wand",
+"ja": "平定の杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Path of the Berserker",
+"ja": "狂戦士の道",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Path of the Blade",
+"ja": "刃の道",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Path of the Pacifist",
+"ja": "平和主義者の道",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Path of the Shield",
+"ja": "盾の道",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Pens and Paper",
+"ja": "筆記用具",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pentil Key",
+"ja": "ペンティルの鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Petrifying Touch",
+"ja": "石化の手",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Pile of Books D",
+"ja": "本の山",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pile of Wood D",
+"ja": "薪の山",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pillory",
+"ja": "さらし台",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pillow",
+"ja": "枕",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pincers",
+"ja": "釘抜き",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pipe",
+"ja": "パイプ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Plant D",
+"ja": "植物",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Planter D",
+"ja": "植木鉢",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Plate",
+"ja": "皿",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Poison Bite",
+"ja": "毒の噛みつき",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Poison Spit",
+"ja": "毒の唾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Poison Spray",
+"ja": "毒の噴射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Poison Sting",
+"ja": "毒針",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Poison Thorn",
+"ja": "毒の棘",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Pool",
+"ja": "プール",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Portal",
+"ja": "ポータル",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Portcullis",
+"ja": "落とし格子",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Post w. Ring D",
+"ja": "輪付きの杭",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pot D",
+"ja": "壺",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Potions",
+"ja": "薬瓶",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Power Master Key",
+"ja": "動力所の親鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Power Spiral",
+"ja": "力の螺旋",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Power Touch",
+"ja": "力の手",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Priest Spirit",
+"ja": "司祭の霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Promising Research",
+"ja": "有望な研究",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Proof's Junk",
+"ja": "プルーフのがらくた",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Proof's Quality Items",
+"ja": "プルーフの上物",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Protection Icon",
+"ja": "防護のイコン",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Punch",
+"ja": "パンチ",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Purifying Blade",
+"ja": "浄化の刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pyroroamer",
+"ja": "パイロローマー",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Quickclaw",
+"ja": "クイッククロー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Quicksilver Boots",
+"ja": "水銀のブーツ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Quicksilver Chain",
+"ja": "水銀の鎖かたびら",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Quicksilver Chitin",
+"ja": "水銀のキチン鎧",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Quicksilver Plate",
+"ja": "水銀の板金鎧",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Roamer",
+"ja": "輝くローマー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Radiate Acid",
+"ja": "酸の放射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Fire",
+"ja": "炎の放射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Ice",
+"ja": "氷の放射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Lightning",
+"ja": "雷の放射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Rake",
+"ja": "熊手",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Razordisk Training",
+"ja": "刃円盤の訓練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Reaper Baton",
+"ja": "死神の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Reaper Charm",
+"ja": "死神の護符",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Reaper Thorn",
+"ja": "死神の棘",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Reaper Turret",
+"ja": "死神の砲台",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Reapers",
+"ja": "死神の棘",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rebel Key",
+"ja": "反逆者の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Recover Shaping Gloves.",
+"ja": "創造術の手袋の回収",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Red Breakcryst",
+"ja": "赤い砕晶",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Red Spore Baton",
+"ja": "赤い胞子の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Reflecting Shield",
+"ja": "反射の盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Refuge Inutile",
+"ja": "隠れ里の無用者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Regrowth",
+"ja": "再生",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Restoration",
+"ja": "回復",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Restoration Spores",
+"ja": "回復の胞子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Restoration Wave",
+"ja": "回復の波",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Restore Control Three.",
+"ja": "制御3号の復旧",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Return to Terrestia",
+"ja": "テレスティアへの帰還",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Rhakkus the Drayk",
+"ja": "ドレイクのラッカス",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Riley",
+"ja": "ライリー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ring of the Eye",
+"ja": "眼の指輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Riposte",
+"ja": "反撃",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Roamer Construct",
+"ja": "ローマー構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Roamer Firefang",
+"ja": "炎牙のローマー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Roamertooth Band",
+"ja": "ローマーの牙の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Robe",
+"ja": "ローブ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rock",
+"ja": "岩",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Alacrity",
+"ja": "敏速のロッド",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Battle",
+"ja": "戦闘のロッド",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Defenses",
+"ja": "防御のロッド",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Succor",
+"ja": "救援のロッド",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rogue Artila",
+"ja": "はぐれアーティラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Clawbug",
+"ja": "はぐれクローバグ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Cockatrice",
+"ja": "はぐれコカトリス",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Cryoa",
+"ja": "はぐれクライオア",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Fyora",
+"ja": "はぐれフィオラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Ornk",
+"ja": "はぐれオーンク",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rogue Roamer",
+"ja": "はぐれローマー",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Thahd",
+"ja": "はぐれサード",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Thahdling",
+"ja": "はぐれサードリング",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Vlish",
+"ja": "はぐれヴリッシュ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Roll",
+"ja": "ロールパン",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rolling Pin",
+"ja": "めん棒",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rope",
+"ja": "ロープ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rough Crystal",
+"ja": "粗い水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Royal Sampler",
+"ja": "王者のそろい踏み",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Ruby",
+"ja": "ルビー",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ruined Docks Key",
+"ja": "廃墟の波止場の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Run Earthquake",
+"ja": "地震発生",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Runeward Construct",
+"ja": "ルーン護の構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward Vlish",
+"ja": "ルーン護ヴリッシュ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rusty Key",
+"ja": "錆びた鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "SECRETS OF ESSENCE",
+"ja": "エッセンスの秘密",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "SHRINE OF DEFIANCE",
+"ja": "反逆の祠",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Sacred Ground",
+"ja": "聖なる大地",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Salt",
+"ja": "塩",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Samaritan Sandals",
+"ja": "慈愛のサンダル",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sandals",
+"ja": "サンダル",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Saw",
+"ja": "のこぎり",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scarecrow",
+"ja": "かかし",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "School Key",
+"ja": "学院の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Scissors",
+"ja": "はさみ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scrub Plant",
+"ja": "低木",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sealed Vat",
+"ja": "密閉された培養槽",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sear Floor",
+"ja": "灼熱床",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Searing Artila",
+"ja": "灼熱のアーティラ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Searing Pot",
+"ja": "灼熱の壺",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Searing Radiance",
+"ja": "灼熱の放射",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Searing Spray",
+"ja": "灼熱の噴射",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Second Guardian",
+"ja": "第二の守護者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Second Wind",
+"ja": "再起",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Servant Blessing",
+"ja": "従者の祝福",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Servile Champion",
+"ja": "サーヴァイルの勇士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shackles",
+"ja": "枷",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shadowstep",
+"ja": "影渡り",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Shadowwalker's Focus",
+"ja": "シャドウウォーカーの集中",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Shaped Belt",
+"ja": "生体のベルト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaped Blade",
+"ja": "生体の刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaped Boots",
+"ja": "生体のブーツ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaped Breastplate",
+"ja": "生体の胸当て",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaped Gauntlets",
+"ja": "生体の籠手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaped Shield",
+"ja": "生体の盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaper Equipment",
+"ja": "シェイパーの器具",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaper Robe",
+"ja": "シェイパーのローブ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaper Specter",
+"ja": "シェイパーの幽鬼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shaper's Belt",
+"ja": "シェイパーのベルト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaper's Boon",
+"ja": "シェイパーの恵み",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sharing Belt",
+"ja": "分与のベルト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sharpener",
+"ja": "砥石",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shattering Blow",
+"ja": "粉砕の一撃",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Sheet of Paper",
+"ja": "紙",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielded",
+"ja": "防護",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Shielding Band",
+"ja": "防護の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielding Knife",
+"ja": "防護のナイフ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielding Spores",
+"ja": "防護の胞子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielding Wave",
+"ja": "防護の波",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Shining Shield",
+"ja": "輝く盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shock Canister",
+"ja": "衝撃のキャニスター",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Shocking Skin",
+"ja": "電撃の皮膚",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Shockwave",
+"ja": "衝撃波",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Shoes",
+"ja": "靴",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sholai Language",
+"ja": "ショーライ語",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Sholai Mage",
+"ja": "ショーライの魔術師",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sholai Researcher",
+"ja": "ショーライの研究者",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sholai Scout",
+"ja": "ショーライの斥候",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sholai Warrior",
+"ja": "ショーライの戦士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sholai Wizard",
+"ja": "ショーライの妖術師",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shrapnel Grenade",
+"ja": "破片の擲弾",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Shrooms D",
+"ja": "キノコ",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sickle",
+"ja": "鎌",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Siege Artila",
+"ja": "攻城アーティラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Siege Thahd",
+"ja": "攻城サード",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sign",
+"ja": "立て札",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Silver Bar",
+"ja": "銀の延べ棒",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Silver Disks",
+"ja": "銀の円盤",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Silver Ring",
+"ja": "銀の指輪",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Singing Rapier",
+"ja": "歌うレイピア",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Skin D",
+"ja": "毛皮",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Skull",
+"ja": "頭蓋骨",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Skulls",
+"ja": "頭蓋骨",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Slay Akkat.",
+"ja": "アッカット討伐",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Slay Corata.",
+"ja": "コラータ討伐",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Slay Gnorrel.",
+"ja": "ノーレル討伐",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Slowed",
+"ja": "減速",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Slowing Shiv",
+"ja": "鈍化の短刀",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slowing Stab",
+"ja": "減速の突き",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Smoke Step",
+"ja": "煙の歩み",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Snag",
+"ja": "スナッグ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Soft Shoes",
+"ja": "柔らかい靴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Someone stole a knife from Inerny, a chef in Vakkiri.",
+"ja": "ヴァッキリの料理人イナーニーの盗まれた包丁",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Source of the Infection",
+"ja": "感染源",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Spawner",
+"ja": "スポナー",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spawner Spray",
+"ja": "スポナーの噴射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Specter",
+"ja": "幽鬼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Specter Boots",
+"ja": "幽鬼のブーツ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Specter Gloves",
+"ja": "幽鬼の手袋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Specter Robe",
+"ja": "幽鬼のローブ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Specter Sage",
+"ja": "幽鬼の賢者",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spectral Claw",
+"ja": "幽霊の爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spectral Priest",
+"ja": "幽体の司祭",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spectral Vlish",
+"ja": "幽体ヴリッシュ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Speed Aura Band",
+"ja": "加速オーラの腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speed Sentinel",
+"ja": "加速の番兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Speed Spores",
+"ja": "加速の胞子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speed Wave",
+"ja": "加速の波",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spellstone",
+"ja": "魔石",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spinny Machine",
+"ja": "回転する機械",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Spirit Claw",
+"ja": "精霊の爪",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Splitting Thorns",
+"ja": "分裂の棘",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spore Switch",
+"ja": "胞子スイッチ",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Spray Crystal",
+"ja": "噴射の水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spray Green Spores",
+"ja": "緑の胞子散布",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spray Red Spores",
+"ja": "赤の胞子散布",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spray Stone Spores",
+"ja": "石の胞子散布",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Srel",
+"ja": "スレル",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Srinivasa",
+"ja": "スリニヴァサ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stability Belt",
+"ja": "安定のベルト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stability Boots",
+"ja": "安定のブーツ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stabilizing Band",
+"ja": "安定化の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Starving Thahd",
+"ja": "飢えたサード",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stasis Shield",
+"ja": "停滞の盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Static Band",
+"ja": "静電気の腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Static Shot",
+"ja": "静電弾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Statue",
+"ja": "像",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stealth Sholai",
+"ja": "隠密のショーライ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Steel",
+"ja": "スティール",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Steel Breastplate",
+"ja": "鋼の胸当て",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Dagger",
+"ja": "鋼の短剣",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Discipline",
+"ja": "鋼の修練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Steel Gauntlets",
+"ja": "鋼の籠手",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Javelin",
+"ja": "鋼の投げ槍",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Shield",
+"ja": "鋼の盾",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Sword",
+"ja": "鋼の剣",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Tablets",
+"ja": "鋼の書板",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Stick",
+"ja": "棒",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stinging Clawbug",
+"ja": "毒針クローバグ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Stone Blocks",
+"ja": "石材",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stone Tablets",
+"ja": "石の書板",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Stool D",
+"ja": "腰掛け",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Strange Roamer",
+"ja": "奇妙なローマー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Studded Belt",
+"ja": "鋲付きベルト",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Student's Belt",
+"ja": "学徒のベルト",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stunned",
+"ja": "気絶",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Stunning Sting",
+"ja": "気絶の針",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Supplies Merchant",
+"ja": "雑貨商人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Support Pylon",
+"ja": "補助パイロン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Suppression Turret",
+"ja": "制圧の砲台",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Swoop",
+"ja": "急降下",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Sword",
+"ja": "剣",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Symbiotic Cloak",
+"ja": "共生のマント",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "TERRESTIA'S LEADERS",
+"ja": "テレスティアの指導者たち",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE ARTILA",
+"ja": "アーティラ",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE BATTLE ALPHA",
+"ja": "バトルアルファ",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE CLAWBUG",
+"ja": "クローバグ",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE COCKATRICE",
+"ja": "コカトリス",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE COMMON",
+"ja": "平民",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE DRAYK",
+"ja": "ドレイク",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE FYORA",
+"ja": "フィオラ",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE GLAAHK",
+"ja": "グラーク",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE ORNK",
+"ja": "オーンク",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE ROAMER",
+"ja": "ローマー",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE THAHD",
+"ja": "サード",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "THE VLISH",
+"ja": "ヴリッシュ",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "Table stuff",
+"ja": "卓上の品",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Taking the Opportunity",
+"ja": "好機の掌握",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Tarnished Amulet",
+"ja": "くすんだ護符",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Tawon Throne",
+"ja": "タウォンの玉座",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Teacup",
+"ja": "ティーカップ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Teapot",
+"ja": "ティーポット",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Techno Stuff",
+"ja": "機材",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Tek's Spectral Dirk",
+"ja": "テクの霊体の短剣",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tend Toward Justice",
+"ja": "正義への傾倒",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Tentazap",
+"ja": "触手電撃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Terrified",
+"ja": "恐怖",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Terror Vlish",
+"ja": "恐怖のヴリッシュ",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Terror Wand",
+"ja": "恐怖の杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Test Cockatrice",
+"ja": "試験体コカトリス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thahd Punch",
+"ja": "サードのパンチ",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thahd Shade",
+"ja": "サードの亡霊",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Thahd Skin Jerkin",
+"ja": "サード革の胴着",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "The Crag Spawner",
+"ja": "岩山の谷のスポナー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "The Inner Crypt",
+"ja": "奥の墓所",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Obedient",
+"ja": "従順なる者",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Secret",
+"ja": "秘密",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Traitor",
+"ja": "裏切り者",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Vengeful",
+"ja": "復讐する者",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Third Guardian",
+"ja": "第三の守護者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thorn",
+"ja": "棘",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thorn Baton",
+"ja": "棘の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thorn Bush",
+"ja": "棘の茂み",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Thorn Spray",
+"ja": "棘の噴射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thread",
+"ja": "糸",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thrown Rock",
+"ja": "投石",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Tinker's Gloves",
+"ja": "職人の手袋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tombs Amulet",
+"ja": "墳墓の護符",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Tombstone D",
+"ja": "墓石",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Tongs",
+"ja": "火ばさみ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tool Craft",
+"ja": "道具製作",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Tool Use",
+"ja": "道具の扱い",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Tooth",
+"ja": "トゥース",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Totem",
+"ja": "トーテム",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Tower Guard",
+"ja": "塔の衛兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Trajkov Amulet",
+"ja": "トラジコフの護符",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Trajkov's Shade",
+"ja": "トラジコフの亡霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tranquil Baton",
+"ja": "鎮静の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tranquil Thorn",
+"ja": "鎮静の棘",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Tranquil Thorns",
+"ja": "鎮静の棘",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Transference Robe",
+"ja": "委譲のローブ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Trap UNUSED",
+"ja": "罠",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Trapdoor",
+"ja": "落とし戸",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Traps 101",
+"ja": "罠入門",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Trash",
+"ja": "ごみ",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tribal Fire Pillar",
+"ja": "部族の炎の柱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Tribal Merchant",
+"ja": "部族の商人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tribal Servile",
+"ja": "部族のサーヴァイル",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tripmine",
+"ja": "仕掛け地雷",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Triumphant Roar",
+"ja": "勝利の咆哮",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Trowel",
+"ja": "こて",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tunic",
+"ja": "チュニック",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Turn Traitor",
+"ja": "寝返り",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Turret",
+"ja": "砲台",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Turret Craft",
+"ja": "砲台製作",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Unformed Cockatrice",
+"ja": "未完成のコカトリス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Unlock Charm",
+"ja": "解錠の呪文",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Unstable Cockatrice",
+"ja": "不安定なコカトリス",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ur-Glaahk",
+"ja": "ウル・グラーク",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Usable Plant",
+"ja": "使える植物",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Use Bandage",
+"ja": "包帯を使う",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Vampiric Lance",
+"ja": "吸血の投げ槍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Vat Boots",
+"ja": "培養槽のブーツ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Vat Chitin",
+"ja": "培養槽のキチン鎧",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Vengeful Spirit",
+"ja": "復讐の霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Venom Baton",
+"ja": "毒の棍棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Venom Thorns",
+"ja": "毒の棘",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Venom Turret",
+"ja": "毒の砲台",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vial of Goo",
+"ja": "粘液の小瓶",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Village Guard",
+"ja": "村の衛兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Vlish Construct",
+"ja": "ヴリッシュ構築体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Vlish Skin Jerkin",
+"ja": "ヴリッシュ革の胴着",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Volatile Thahd",
+"ja": "暴走サード",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vulnerable",
+"ja": "脆弱",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "WASTES JOURNAL",
+"ja": "荒野の日誌",
+"keep": false,
+"cat": "codex"
+},
+{
+"en": "War Cry",
+"ja": "雄叫び",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Ward Mastery",
+"ja": "守りの熟達",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Warded Robe",
+"ja": "結界のローブ",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Warehouse Key",
+"ja": "倉庫の鍵",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Warning Crystal",
+"ja": "警告の水晶",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Warrior Servile",
+"ja": "戦士サーヴァイル",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Warrior's Focus",
+"ja": "戦士の集中",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Washtub D",
+"ja": "たらい",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wastes Ghost",
+"ja": "荒野の幽霊",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Watchhill Spawner",
+"ja": "見張りの丘スポナー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Water Bucket",
+"ja": "水入りバケツ",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Weakness Field",
+"ja": "衰弱の場",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Web Body",
+"ja": "糸に巻かれた死体",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Weights",
+"ja": "重り",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Whip",
+"ja": "鞭",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wild Fyora",
+"ja": "野生のフィオラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Wind Walker",
+"ja": "風を歩む者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Wine",
+"ja": "ワイン",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Witch Spirit",
+"ja": "魔女の霊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Woo",
+"ja": "ウー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Wooden Shield",
+"ja": "木の盾",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Woodworking",
+"ja": "木工道具",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wrack Claw",
+"ja": "苦悶の爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Wristflinger Training",
+"ja": "リストフリンガー訓練",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Yankshot",
+"ja": "引き寄せ撃ち",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "You need to talk to Gnorrel to get more guidance.",
+"ja": "ノーレルからの次の指示",
+"keep": false,
+"cat": "quest title"
+},
+{
+"en": "Your Service is Welcomed",
+"ja": "歓迎される奉仕",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Yu-La",
+"ja": "ユーラ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Zavor's Band",
+"ja": "ザヴォールの腕輪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Zee",
+"ja": "ジー",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Zinaida",
+"ja": "ジナイーダ",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Znaf's Supplies",
+"ja": "ズナフの雑貨店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Zygan",
+"ja": "ザイガン",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crumbling Docks",
+"ja": "崩れかけた波止場",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Abandoned Vale",
+"ja": "見捨てられた谷",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Bandit Woods",
+"ja": "山賊の森",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Spiral Burrow",
+"ja": "螺旋の巣穴",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Thorny Fen",
+"ja": "いばらの沼地",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Pentil Plains",
+"ja": "ペンティル平原",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Pentil East",
+"ja": "ペンティル東部",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Thorny Woods",
+"ja": "いばらの森",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Tombs",
+"ja": "墳墓",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Southbridge",
+"ja": "南橋",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Buried Cells",
+"ja": "埋もれた監房",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Quiet Marshes",
+"ja": "静かな湿地",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Stone Circle",
+"ja": "石の環",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Crystal Burrow",
+"ja": "結晶の巣穴",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Servile Outpost",
+"ja": "サーヴァイルの前哨地",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Kazg Ruins",
+"ja": "カズグの廃墟",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Kazg Plains",
+"ja": "カズグ平原",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Servile Warren",
+"ja": "サーヴァイルの巣穴",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Tribal Woods",
+"ja": "部族の森",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Icy Tunnels",
+"ja": "凍った地下道",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Eastern Kazg",
+"ja": "東カズグ",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Holding Two",
+"ja": "第2収容所",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Refugee Cave",
+"ja": "避難民の洞窟",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Dock Ruins",
+"ja": "波止場の廃墟",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Wooded Valley",
+"ja": "森の谷",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Underground River",
+"ja": "地下の川",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Eastern Mines",
+"ja": "東の鉱山",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Mine Core",
+"ja": "鉱山の中枢",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Northern Mines",
+"ja": "北の鉱山",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Western Mines",
+"ja": "西の鉱山",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Arena",
+"ja": "闘技場",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Guarded Bridge",
+"ja": "警備された橋",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Patrolled Dell",
+"ja": "見回りの谷間",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Winding Road",
+"ja": "曲がりくねった道",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Sealed Lab",
+"ja": "封印された研究所",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Icewalls",
+"ja": "氷壁",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Crossroads",
+"ja": "十字路",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Peaceful Vale",
+"ja": "平穏の谷",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Patrol Bridge",
+"ja": "巡回の橋",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Hill",
+"ja": "丘",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Kantre's Realm",
+"ja": "カントレの領域",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Power Core",
+"ja": "動力の中枢",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Front Gate",
+"ja": "正門",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The West Gate",
+"ja": "西門",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Vats",
+"ja": "培養槽",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Central Labs",
+"ja": "中央研究所",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Research Quarters",
+"ja": "研究者居住区",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Holding Cells",
+"ja": "収容監房",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Geneforge",
+"ja": "ジーンフォージ",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Junkyard",
+"ja": "がらくた置き場",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Western Wastes",
+"ja": "西の荒野",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Valley of the Wind",
+"ja": "風の谷",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Ancient Crypt",
+"ja": "古代の墓所",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Drayk's Vale",
+"ja": "ドレイクの谷",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Spirit's City",
+"ja": "霊の都",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Sentinels",
+"ja": "番兵たち",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "The Great Temple",
+"ja": "大神殿",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Shaper Crypt",
+"ja": "シェイパーの墓所",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Guarded Docks",
+"ja": "警備された波止場",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Inutile Village",
+"ja": "無用者の村",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Ascended Labs",
+"ja": "昇華者の研究所",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Barrens Research",
+"ja": "荒れ地の研究所",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Barrens Bunker",
+"ja": "荒れ地の地下壕",
+"keep": true,
+"cat": "zone name",
+"max_bytes": 31
+},
+{
+"en": "Healing Pools",
+"ja": "癒しの泉",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Pinner's Hall",
+"ja": "ピナーの広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Khobar's Hall",
+"ja": "コーバーの広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Trading Post",
+"ja": "交易所",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Alchemist",
+"ja": "錬金術師",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Main School Hall",
+"ja": "学院の大広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Lab Hall",
+"ja": "研究所の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Swan's Hall",
+"ja": "スワンの広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Storage Courtyard",
+"ja": "倉庫の中庭",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Ellhrah's Hall",
+"ja": "エルラーの広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Guarded Passage",
+"ja": "警備された通路",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Stairway Down",
+"ja": "下り階段",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Spawner's Lair",
+"ja": "スポナーの巣",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Warehouse",
+"ja": "倉庫",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Scavenger's Hut",
+"ja": "廃品あさりの小屋",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Strange Pool",
+"ja": "奇妙な泉",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Records Hall",
+"ja": "記録の間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Obeyer Hall",
+"ja": "従順派の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Woodworkers",
+"ja": "木工所",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Hall",
+"ja": "広間",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Farmer's Hall",
+"ja": "農夫の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Traveler's Hall",
+"ja": "旅人の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Old Laboratory",
+"ja": "古い研究所",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Bazaar",
+"ja": "市場",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Barracks",
+"ja": "兵舎",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Old Altar",
+"ja": "古い祭壇",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Embalming Hall",
+"ja": "防腐処理の間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Hermit Lair",
+"ja": "隠者の住みか",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Lahnee's Shop",
+"ja": "ラーニーの店",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Sholai Camp",
+"ja": "ショーライの野営地",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Gray Mines",
+"ja": "灰色鉱山",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Mind Chamber",
+"ja": "頭脳の間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Buron's Shop",
+"ja": "ブロンの店",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Ancient Altar",
+"ja": "古代の祭壇",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Shaper Waypoint",
+"ja": "シェイパーの道標",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Trade Hall",
+"ja": "交易の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Taker's Hall",
+"ja": "奪取派の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Blade's Office",
+"ja": "ブレイドの執務室",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Houten's Cell",
+"ja": "ハウテンの独房",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Old Library",
+"ja": "古い書庫",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Sholai Chambers",
+"ja": "ショーライの部屋",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Breeding Workshop",
+"ja": "繁殖工房",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Servile Dining Hall",
+"ja": "サーヴァイルの食堂",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Hiding Place",
+"ja": "隠れ場所",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Kurit's Workshop",
+"ja": "クリットの工房",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Masha's Camp",
+"ja": "マーシャの野営地",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Controls",
+"ja": "制御装置",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Stairway",
+"ja": "階段",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Power Source",
+"ja": "動力源",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Control Panel",
+"ja": "制御盤",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Astrov's Cave",
+"ja": "アストロフの洞窟",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Trader's Cave",
+"ja": "商人の洞窟",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Old Door",
+"ja": "古い扉",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Control Chamber",
+"ja": "制御室",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Main Bridge",
+"ja": "大橋",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Dispenser Mind",
+"ja": "配給の頭脳",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Pools",
+"ja": "泉",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Crystal Processor",
+"ja": "結晶処理装置",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Primary Storage",
+"ja": "第一倉庫",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Beta Lair",
+"ja": "ベータの巣",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Sholai Base",
+"ja": "ショーライの基地",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Beta Grove",
+"ja": "ベータの木立",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Cultist Lair",
+"ja": "狂信者の巣窟",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Servile Workshop",
+"ja": "サーヴァイルの工房",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Corata's Chamber",
+"ja": "コラータの部屋",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Mind Ramel",
+"ja": "頭脳ラメル",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Zavor's Workshop",
+"ja": "ザヴォールの工房",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Tek's Crypt",
+"ja": "テクの墓所",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Green Mines",
+"ja": "緑鉱山",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Gray Mine Path",
+"ja": "灰色鉱山の道",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Abandoned Temple",
+"ja": "見捨てられた神殿",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Freezing Core",
+"ja": "凍結の中枢",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Lair of Syros",
+"ja": "サイロスの巣",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Darian's Home",
+"ja": "ダリアンの家",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "AAaaa",
+"ja": "AAaaa",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "CcaaA",
+"ja": "CcaaA",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Pool Hall",
+"ja": "泉の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Sofya's Bridge",
+"ja": "ソフィアの橋",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Gray Mine Ruin",
+"ja": "灰色鉱山の廃墟",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Alpha Clearing",
+"ja": "アルファの空き地",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Ell's Cave",
+"ja": "エルの洞窟",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Mind Hall",
+"ja": "頭脳の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Gyah-Ki's Lair",
+"ja": "ギャー・キの巣",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Kantre's Chamber",
+"ja": "カントレの部屋",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Radiation Core",
+"ja": "放射の中枢",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "View Chamber",
+"ja": "展望室",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Trajkov's Quarters",
+"ja": "トラジコフの居室",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Presentation Chamber",
+"ja": "披露の間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Camp",
+"ja": "野営地",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Stone Pylon",
+"ja": "石のパイロン",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Stone Pillar",
+"ja": "石柱",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Strange Pylon",
+"ja": "奇妙なパイロン",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Shaping Machinery",
+"ja": "創造術の機械",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Thahd Nest",
+"ja": "サードの巣",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Old Pylon",
+"ja": "古いパイロン",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Drayk Warren",
+"ja": "ドレイクの巣穴",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Halm's Cave",
+"ja": "ハルムの洞窟",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Thahd Pit",
+"ja": "サードの穴",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Ancient Temple",
+"ja": "古代の神殿",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Laboratory",
+"ja": "研究所",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Old Obelisk",
+"ja": "古いオベリスク",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Ornk Altar",
+"ja": "オーンクの祭壇",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Red Mines",
+"ja": "赤鉱山",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Treasure Chamber",
+"ja": "宝物庫",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Shaper's Quarters",
+"ja": "シェイパーの居室",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Boat",
+"ja": "船",
+"keep": false,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Guarded Door",
+"ja": "警備された扉",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Bandit Camp",
+"ja": "山賊の野営地",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Meeting Hall",
+"ja": "集会場",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Cockatrice Cave",
+"ja": "コカトリスの洞窟",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Ascended Hall",
+"ja": "昇華者の広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Yu-La's Shop",
+"ja": "ユー・ラの店",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Brigand Lair",
+"ja": "盗賊の隠れ家",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Swanwick's Hall",
+"ja": "スワンウィックの広間",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "Incineration Chamber",
+"ja": "焼却室",
+"keep": true,
+"cat": "map label",
+"max_bytes": 39
+},
+{
+"en": "pet",
+"ja": "使い魔",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "pets",
+"ja": "使い魔",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "action points",
+"ja": "行動ポイント",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Action Points",
+"ja": "行動ポイント",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "commons",
+"ja": "平民",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "spawners",
+"ja": "スポナー",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "lockpicks",
+"ja": "解錠道具",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Blademaster",
+"ja": "ブレードマスター",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Shadowwalker",
+"ja": "シャドウウォーカー",
+"keep": true,
+"cat": "manual"
+}
+]

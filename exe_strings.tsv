@@ -1,0 +1,843 @@
+# rva	english	japanese	code refs	pointer refs
+c68c8	Inactive creature given as ability user.	能力の使用者に非アクティブなキャラクターが指定された。	1ace2,2458e,24741,248c1,4d516,5a526,5bf17,5f61e,730d5	
+c68f8	NULL item given to ability engine.	能力エンジンにNULLのアイテムが渡された。	4d1b3,5f6bd	
+c6920	NULL weapon given to ability engine.	能力エンジンにNULLの武器が渡された。	4d3ae,5c107	
+c6948	Target char not present.	対象のキャラクターがいない。	18f8	
+c6968	Ability engine queried for missing character.	能力エンジンが存在しないキャラクターを参照した。	29b6	
+c6998	Ability engine queried for range of empty ability.	能力エンジンが空の能力の射程を参照した。	2a19	
+c6a00	You can only cast this spell on allies.	この呪文は味方にしか使えない。	2c29	
+c6a28	You can only cast this spell on enemies.	この呪文は敵にしか使えない。	2c53	
+c6ac0	Affects Single Ally	味方1人に効果	3b7c	
+c6ad8	Affects Nearby Allies	近くの味方に効果	3b47	
+c6af0	Affects Nearby Foes	近くの敵に効果	3b12	
+c6b08	Affects Everyone Nearby	近くの全員に効果	3ade	
+c6b20	Costs %d essence, %d energy. 	エッセンス%d、精神力%dを消費。	3c34	
+c6b40	Costs %d energy. 	精神力%dを消費。	3c62	
+c6b58	Uses %d action points. 	行動ポイント%dを使用。	3d9d	
+c6ba8	Cone Attack	扇状攻撃	41c8,4494,4924	
+c6bb8	Affects an area.	範囲に効果。	42ba,451b,49a9	
+c6bd0	%s base %s damage.%s	基本ダメージ%s（%s）。%s	434f	
+c6be8	%s %s damage.%s%s	ダメージ%s（%s）。%s%s	4367	
+c6c00	%s for %s Turns.%s%s	%s（%sターン）。%s%s	45ce,4bee	
+c6c18	%s %s damage to foe near target.%s%s	目標の近くの敵にダメージ%s（%s）。%s%s	465d	
+c6c40	%s for %s Turns to foe near target.%s%s	目標の近くの敵に%s（%sターン）。%s%s	4739	
+c6c68	Leap to target.	目標へ跳躍する。	4817	
+c6c78	Knock back %s spaces.%s	%sマス吹き飛ばす。%s	4831	
+c6c90	All abilities inactive for %s turns.%s	%sターンの間、すべての能力が使えなくなる。%s	4a22	
+c6cb8	%s damage to self.%s	自分に%sのダメージ。%s	4aa4	
+c6cd0	Heal for %s.%s%s	体力を%s治癒する。%s%s	4b32	
+c6ce8	Cures 1 hostile effect.%s%s	有害な効果を1つ治療する。%s%s	4ca2	
+c6d08	Cure %s hostile effects.%s%s	有害な効果を%s個治療する。%s%s	4cca	
+c6d28	Cures 1 mental effect.%s%s	精神への効果を1つ治療する。%s%s	4d77	
+c6d48	Cure %s mental effects.%s%s	精神への効果を%s個治療する。%s%s	4d9f	
+c6d68	All inactive abilities return %s turns earlier.%s	使えなくなっている能力がすべて%sターン早く回復する。%s	4e1f	
+c6da0	Restore %s energy.%s	精神力を%s回復する。%s	4ea1	
+c6db8	Restore %s essence.%s	エッセンスを%s回復する。%s	4f23	
+c6dd0	Massive bonus damage to low-health foes.	体力の少ない敵に大きな追加ダメージ。	4ffd	
+c6e00	Pulls foes closer.	敵を引き寄せる。	506f	
+c6e18	Challenges nearby foes, drawing their attacks.	近くの敵を挑発し、攻撃を引きつける。	50e1	
+c6e48	 on ground.	を設置する。	519b	
+c6e58	Places 	地面に	5170	
+c6e60	Doesn't end turn.%s	ターンを終了しない。%s	51b8	
+c6e78	Foes less likely to attack you.	敵に狙われにくくなる。	5297	
+c6e98	Summons an ally for %s turns.%s	%sターンの間、味方を召喚する。%s	52b1	
+c6eb8	Summons a %s for %s turns.%s	%sを%sターンの間召喚する。%s	5343	
+c6ed8	Create a decoy.	囮を作り出す。	5429	
+c6ee8	Revives a fallen party member.	倒れた仲間を蘇生する。	549b	
+c6f08	Hastes a pet and heals for %s.%s	使い魔を加速させ、体力を%s治癒する。%s	54b5	
+c6f30	Attack does critical damage.%s	攻撃が会心のダメージを与える。%s	5538	
+c6f50	Teleport to target space.	目標のマスへ瞬間移動する。	5611	
+c6f70	Evades!	回避！	5c20	
+c6f78	 evades the attack.	は攻撃を回避した。	5c75	
+c6f90	 is missed.	への攻撃は外れた。	5cd4	
+c6fa0	 is missed. (Hit chance: 	への攻撃は外れた。(命中率: 	5cee	
+c6fbc	Missed	ミス	5cfd	
+c6fc8	Spines!	トゲ！	5eac	
+c6fd0	Shock!	電撃！	5fa1	
+c6fd8	Riposte!	反撃！	607c	
+c6fe8	 ripostes the attack.	は攻撃に反撃した。	609e	
+c7000	Exploding boils!	腫れ物が破裂！	617a	
+c7018	 feels confused after the blow lands.	は一撃を加えた後、混乱した。	6238	
+c7040	 feels sluggish after the blow lands.	は一撃を加えた後、動きが鈍った。	62b2	
+c7068	 is sprayed by acid from the wound.	は傷口から噴き出した酸を浴びた。	62f9	
+c7090	 is sprayed by venom from the wound.	は傷口から噴き出した毒液を浴びた。	6348	
+c70b8	 loses control after touching this foe.	はこの敵に触れて自制を失った。	6391	
+c70e0	 is filled with terror after striking the blow.	は一撃を加えた後、恐怖に襲われた。	63db	
+c7110	 feels weaker after the blow lands.	は一撃を加えた後、力が抜けた。	6425	
+c7138	 is wounded by spines.	はトゲで傷ついた。	646f	
+c7150	 drips poison into the wound.	は傷口に毒を滴らせた。	6544	
+c7170	 drips searing venom into the wound.	は傷口に焼けつく毒液を滴らせた。	657d	
+c7198	 with terror.	を恐怖で圧倒した。	65b8	
+c71a8	 overwhelms 	が	65bf	
+c71c0	 clouds the mind of 	が次の者の心を曇らせた: 	6602	
+c71d8	 makes time slow down for 	が次の者の時の流れを遅くした: 	6645	
+c71f8	 get very tired.	をひどく疲れさせた。	6681	
+c7210	 makes 	が	6688	
+c7218	Fatigued!	疲労！	669a,8309,895b,8c38	
+c7228	 paralyzes 	が次の者を麻痺させた: 	66f4	
+c7238	Critical!	会心！	6d92,80f7,87a1,8d74	
+c7248	Cleave!	薙ぎ払い！	70ab	
+c7250	Leap!	跳躍！	73b4,972c	
+c7258	No room next to the target.	目標の隣に空きがない。	73fc	
+c7278	Knockback!	吹き飛ばし！	7538,822a,88de,8caf	
+c7284	Pull!	引き寄せ！	78ae	
+c7290	Deathblow!	必殺の一撃！	79af	
+c72a0	Revived!	蘇生！	7cae,7e66,9126,928f	
+c72b0	Pulled!	引き寄せられた！	82ef,8943	
+c72b8	Challenged!	挑発！	836c	
+c72c8	Speed up!	加速！	917d	
+c72d8	Hiding!	隠れた！	91c6	
+c72e0	You can't cast this spell unless you have a pet.	使い魔がいないとこの呪文は唱えられない。	9442	
+c7370	Char using abil not present.	能力を使うキャラクターがいない。	af13	
+c7390	Item being used not defined.	使用中のアイテムが定義されていない。	9f3f	
+c73b0	You have to have a pet to use this ability.	この能力を使うには使い魔が必要だ。	9eef	
+c73e0	You can't cast summon spells when you already have a pet.	すでに使い魔がいるときは召喚呪文を唱えられない。	9ff4	
+c7420	 experiences a sudden burst of speed.	は突然、素早さが一気に増した。	a6bd	
+c7448	Hasted!	加速！	a70e	
+c7450	Quick Action!	早業！	a729	
+c7460	Reloaded baton.	棍棒に再装填した。	a850	
+c7470	Combat has begun! (To end combat, press the Peace button below.)	戦闘開始！　（戦闘を終えるには、下の平和ボタンを押してください。）	c7d3	
+c74b8	End Combat: Cancelled. Combat will continue.	戦闘終了: 取り消した。戦闘を続行する。	ca8b	
+c74f0	End Combat: An enemy is visible. Combat will end at the end of this round. If something tries to attack you, combat will immediately restart.	戦闘終了: 敵が見えている。このラウンドの終わりに戦闘を終了する。何かに攻撃されそうになれば、すぐに戦闘が再開する。	cac5	
+c7580	Ending Combat Mode	戦闘モード終了	ce78	
+c7598	Starting new round.	新しいラウンドを開始。	d12a	
+c75b0	Now active: 	行動中: 	daea	
+c75c0	Active	行動中	dafd	
+c75d0	Are you sure you want to end this character's turn? (Select again to end turn.)	このキャラクターのターンを終了しますか？　（もう一度選ぶとターンを終了します。）	7bdb1	
+cae30	You gain a special item: 	特別なアイテムを入手: 	fb6e,fbc6	
+cae50	You lose a special item: 	特別なアイテムを失った: 	fcf5,fd51	
+caeb8	A new quest has been added to your list.	新しいクエストが一覧に追加された。	1000e,1003a	
+caee8	  (To see your quest list, press the Journal button.)	  （クエストの一覧を見るには、日誌ボタンを押してください。）	1001f,1004b	
+caf20	A quest has been completed.	クエストを達成した。	fff2	
+caf40	Quest Advanced: %s	クエスト進展: %s	ff71	
+caf78	Now Entering: %s.	%sに入った。	11e59	
+cafc0	Autosave	オートセーブ	124a7,7862e	
+cafd0	Autosave: Done.	オートセーブ: 完了。	124b8	
+cb020	Leave Zone: You can't leave the zone until all of your creations are standing near you.	エリア移動: 創造体が全員近くにいないと、このエリアを離れられない。	12851	
+cb0d0	 assigned to full group.	は満員のグループに割り当てられた。	137d1,13944,13c18	
+cb1b0	. This entry is already in your codex.	。この項目はすでに図鑑にある。	140a9	
+cb1d8	You have learned about: 	知識を得た: 	140bd,14111,14220,14280	
+cb200	. This entry has been added to your codex (which can be read in the Journal).	。この項目が図鑑に追加された（日誌で読める）。	1420c,14267	
+cb250	Drop on your portrait to equip it. Otherwise, put it in your pack or on the ground.	肖像に落とすと装備します。それ以外は、荷物か地面に置いてください。	149ac	
+cb2b0	Drop on your portrait to equip it. Otherwise, put it in your pack or junk bag.	肖像に落とすと装備します。それ以外は、荷物かがらくた袋に入れてください。	149a5	
+cb300	Encumbered.	重量超過。	14bf3,66831	
+cb310	You are heavily encumbered. You won't be able to cast spells or function well in combat until you take off some bulky armor.	装備が重すぎる。かさばる防具を外すまで、呪文を唱えられず、戦闘でもうまく動けない。	14c0b	
+cb390	You open your Junk Bag. Useless items go here. You can sell them back in town.	がらくた袋を開けた。不要なアイテムはここに入れておけば、町で売れる。	152fa	
+cb3e0	You sell everything in your Junk Bag the store can afford.	がらくた袋の中身を、店が買い取れる分だけすべて売った。	15551	
+cb420	You don't have anything in your Junk Bag the store can buy.	がらくた袋に、この店が買い取れる物はない。	1554a	
+cb460	You put this in your junk bag. (You can also Control-click an item to put it here.)	これをがらくた袋に入れた。（Ctrlキーを押しながらアイテムをクリックしても、ここに入れられます。）	157df,1633d,16c4d	
+cb4b8	Your junk bag is full.	がらくた袋がいっぱいだ。	15816,16355,16cf3	
+cb4d0	Can't drop any more items here. (Store some items in a different area.)	ここにはこれ以上アイテムを置けない。（アイテムは別のエリアに保管してください。）	158ae	
+cb518	You put the item away.	アイテムをしまった。	1593d	
+cb530	You put the item on the forge.	アイテムを炉に置いた。	15936	
+cb550	Can't put any more items in here. (Store some items in a different area.)	ここにはこれ以上アイテムを入れられない。（アイテムは別のエリアに保管してください。）	15972	
+cb5a0	Get Item: You took an item that isn't yours. Your crime was seen!	アイテム取得: 他人の物を取った。犯行を見られた！	16a9c	
+cb5e8	Get Item: You stole the item without anyone seeing you.	アイテム取得: 誰にも見られずにアイテムを盗んだ。	16b69	
+cb620	You don't have room in your pack.	荷物に空きがない。	17090	
+cb648	You can't equip this item.	このアイテムは装備できない。	174f7	
+cb668	Inventory	持ち物	178a7,728cc,72930	
+cb678	Sell Items	アイテムを売る	1789e	
+cb688	Money in store:|  %d	店の所持金:|  %d	17c82	
+cb6a0	Get All Items	すべて拾う	17e19	
+cb6b0	Take all items on the ground nearby.	近くの地面にあるアイテムをすべて拾う。	17eaf	
+cb6d8	Doesn't take items that are useless or not your property.	不要なアイテムや他人の物は拾わない。	18225	
+cb714	NY	NY	1837e	
+cb718	Wearing	装備中	18788	
+cb720	%d lbs	%dポンド	187cd	
+cb728	Can Equip	装備可能	18741	
+cb738	   Coins	   コイン	1871d	
+cb748	Very Cheap	とても安い		c9ad8
+cb758	Reasonable	手頃		c9ae0
+cb768	Average	普通		c9ae8
+cb770	Expensive	高い		c9af0
+cb780	Very Expensive	とても高い		c9af8
+cb790	Exorbitant	法外		c9b00
+cb7a0	Ridiculous	ばかげた高値		c9b08
+cb808	Costs %d.	価格%d。	197e8	
+cb818	Prices: %s	価格: %s	19972	
+cb828	Your Coins: %d	所持コイン: %d	199f4	
+cb838	Coins in Store: %d	店のコイン: %d	19a62	
+cb850	 | |Press the Buy button to purchase an item.	 | |アイテムを買うには「購入」ボタンを押してください。	19b1c	
+cb880	%s doesn't have any abilites or items to use.	%sには使える能力やアイテムがない。	19cd8	
+cb8b0	%s doesn't have any abilites or items to select.	%sには選べる能力やアイテムがない。	19d59	
+cb8e8	Select the ability or item to use.	使う能力かアイテムを選んでください。	19e34	
+cb910	Abilities use up energy and essence.	能力は精神力とエッセンスを消費します。	19e47	
+cb938	Select the item or ability for your Quick	クイック使用枠に入れるアイテムか能力を	19e0c	
+cb968	Use slot. Right-Click it to clear it.	選んでください。右クリックで解除します。	19e1f	
+cb990	Use What Ability or Item?	使う能力・アイテム	1aaed	
+cb9b0	Set Quick Use Button	クイック使用ボタンの設定	1aae4	
+cb9c8	Your Medals	獲得したメダル	1b220	
+cb9d8	Secret medal.	秘密のメダル。	1b583	
+cb9f0	Welcome to Geneforge! Select one of the three character types to the left. Use the text box to change your name. When you're ready, press the 'OK' button.	ジーンフォージへようこそ！　左の3種類のキャラクタータイプから1つを選んでください。名前はテキストボックスで変更できます。準備ができたら「OK」ボタンを押してください。	1bb34	
+cba8c	Andras	アンドラス	1bbce:r,1bbf6:r,1c46b	
+cbaa0	You are now training this character. Use the '+' buttons to spend skill points.	このキャラクターを訓練しています。「+」ボタンで技能ポイントを使ってください。	1ba92	
+cbaf0	These are your character's skills. Use the Tab at the top to see your abilities.	キャラクターの技能です。上のタブで能力を確認できます。	1ba84	
+cbb48	You are now freely edit this character. Press 'OK' when done.	このキャラクターを自由に編集できます。終わったら「OK」を押してください。	1ba3a	
+cbb88	Select Difficulty	難易度の選択	1beb5:r	
+cbba0	  Casual   	 カジュアル	1bf77:r	
+cbbb0	  Normal   	  ノーマル 	1c025:r	
+cbbc0	  Veteran   	  ベテラン  	1c0c5:r	
+cbbd0	  Torment   	 トーメント 	1c165:r	
+cbbe0	(You can change the game's difficulty later in Settings.)	（難易度は後で設定から変更できます。）	1c215:r	
+cbc1c	Dakro	ダクロ	1c472	
+cbc24	Esther	エスター	1c479	
+cbc30	Start New Game	新しいゲームを始める	1d297	
+cbc40	Character Editor	キャラクターエディター	1d273	
+cbc58	Your name:	名前:	1d6c7	
+cbc68	Changing your name:	名前の変更:	1dcfe	
+cbc80	Select your portrait to change your character's name.	肖像を選ぶと名前を変更できます。	1dda2	
+cbcb8	Level	レベル	1df02	
+cbcc0	Skill Points	技能ポイント	1df45	
+cbcd0	Exp.	経験	1df7a	
+cbcd8	Experience	経験値	1debe,1e578,1ed8a	
+cbce8	   Health	   体力	1dfbe	
+cbd00	   Essence	   エッセンス	1dff7	
+cbd10	   Energy	   精神力	1e033	
+cbd20	Your Level:	レベル:	1e285	
+cbd30	A measure of your character's power. Kill foes, explore, and complete quests to gain levels.	キャラクターの強さの目安です。敵を倒し、探索し、クエストを達成するとレベルが上がります。	1e2d1	
+cbd90	Skill Points:	技能ポイント:	1e431	
+cbda0	You get 10 skill points when you get a level. Spend them to increase your abilities below.	レベルが上がると技能ポイントを10得ます。下の能力を上げるのに使ってください。	1e47d	
+cbe00	Kill foes, explore, and complete quests to gain experience. You will gain your next level at %d experience.	敵を倒し、探索し、クエストを達成すると経験値を得ます。経験値が%dになると次のレベルに上がります。	1e613	
+cbe70	Number of times you've attacked: A lot.	攻撃した回数: 数えきれない。	1e6eb	
+cbe98	Number of times you've attacked: %d	攻撃した回数: %d	1e6fc	
+cbec0	You have made a creation in this game.	このゲームで創造体を作ったことがある。	1e82d	
+cbee8	You have used a cheat code in this game.	このゲームでチートコードを使ったことがある。	1e8d3	
+cbf18	Health:	体力:	1e964	
+cbf20	How much damage you can take before you die. Stand by a healing pool or return to a friendly town to restore your health. Increase your Endurance to get more health.	死ぬまでに耐えられるダメージの量です。癒しの泉のそばに立つか、友好的な町に戻ると体力が回復します。持久力を上げると体力が増えます。	1e9b0	
+cbfc8	Essence:	エッセンス:	1eaab	
+cbfe0	How much essence you can use to cast spells or make creations. Stand by an essence pool or return to a friendly town to restore your essence. Essence used to make a creation doesn't return until the creation dies.	呪文を唱えたり創造体を作ったりするのに使えるエッセンスの量です。エッセンスの泉のそばに立つか、友好的な町に戻ると回復します。創造体を作るのに使ったエッセンスは、その創造体が死ぬまで戻りません。	1eaf7	
+cc0c0	You are currently using %d Essence to maintain your creations. Increase your Essence Mastery to get more essence.	現在、創造体の維持にエッセンスを%d使っています。エッセンス熟達を上げるとエッセンスが増えます。	1ebbc	
+cc138	Spell Energy:	精神力:	1ecb9	
+cc150	How much energy you can use to cast spells. Spell energy returns as time passes. Increase your Intellect to get more energy.	呪文を唱えるのに使える精神力の量です。精神力は時間とともに回復します。知力を上げると精神力が増えます。	1ed05	
+cc1d0	Cost %d	コスト%d	1eff2	
+cc1e0	Combat Skills	戦闘技能	1f8df	
+cc1f0	Weak	弱い	1f8c2	
+cc1f8	Strong	強い	1f8c9,1fc15,1fc50,1fcb9	
+cc200	Magic Skills	魔法技能	1f95c	
+cc210	Shaping Skills	創造術技能	1f9da	
+cc220	General Skills	一般技能	1fa65	
+cc230	Resistances:	耐性:	1fd54,69a25:r	
+cc240	Armor	防御	1fddc	
+cc250	Fire |Shaping	炎の|創造術	20315,20346+8,20350+c	
+cc260	Battle |Shaping	戦闘の|創造術	2032a	
+cc270	Magic |Shaping	魔法の|創造術	203df,2037a+8,20384+c,2038f+e	
+cc280	Battle |Magic	戦闘|魔法	203ec,203a2+8,203ac+c	
+cc290	Mental |Magic	精神|魔法	20414,203c3+8,203cd+c	
+cc2a0	Blessing |Magic	祝福|魔法	2042d	
+cc2b0	Healing |Craft	治癒|術	20456,20407+8,20421+c,2043b+e	
+cc2c0	Can't Train: You don't have enough skill points to increase this.	訓練不可: 技能ポイントが足りない。	1f7b5	
+cc308	Make Creation: Not enough room near your character.	創造体を作る: キャラクターの近くに十分な場所がない。	20e0d	
+cc340	Create Creation	創造体の作成	21d44	
+cc350	Edit Creation	創造体の編集	21d3b	
+cc360	Symbol:	シンボル:	22066	
+cc368	Your level	自分のレベル	22255	
+cc380	To increase a creation's level, buy the upgrades to the upper right. You can also increase the skill for making its type. (Improve Fire Shaping to give all your existing fyoras levels, etc.)	創造体のレベルを上げるには、右上の強化を購入してください。その種類を作る技能を上げても、レベルが上がります。（炎の創造術を上げると、今いるフィオラ全員のレベルが上がる、など。）	222bf	
+cc440	Current Essence	現在のエッセンス	221d0	
+cc450	The amount of essence your character has now. Essence spent on creations is tied up until the creation dies. Return to a town to regain lost essence.	キャラクターが今持っているエッセンスの量です。創造体に使ったエッセンスは、その創造体が死ぬまで戻りません。町に戻ると、失ったエッセンスを取り戻せます。	2223b	
+cc4e8	Essence in creations	創造体のエッセンス	221af	
+cc500	The amount of essence being used to maintain your creations. Essence spent on creations is tied up until the creation dies. Return to a town to regain lost essence.	創造体の維持に使われているエッセンスの量です。創造体に使ったエッセンスは、その創造体が死ぬまで戻りません。町に戻ると、失ったエッセンスを取り戻せます。	221bf	
+cc5a8	Creation base cost	創造体の基本コスト	2217c	
+cc5c0	The base cost in essence for this creation, before you buy any upgrades. You can train this creation later to give it more upgrades.	強化を購入する前の、この創造体の基本エッセンスコストです。この創造体は後で訓練して、さらに強化できます。	2219b	
+cc648	Essence per upgrade	強化ごとのエッセンス	2214e	
+cc660	The cost in essence for each upgrade for this creation, before you buy any upgrades. You can train this creation later to give it more upgrades.	強化を購入する前の、この創造体の強化1回ごとのエッセンスコストです。この創造体は後で訓練して、さらに強化できます。	22162	
+cc6f8	%s skill needed: %d	必要な%s: %d	22919,25310	
+cc710	Your %s skill: %d	自分の%s: %d	22a0e,2540d	
+cc728	You haven't learned to make these yet.	これの作り方はまだ習得していない。	22b70	
+cc750	Base level: %d	基本レベル: %d	22c2d,25556	
+cc760	  + Extra %s skill: %d	  + %sの追加技能: %d	22d8e,25660	
+cc778	  + Skill with this type: %d	  + この種類の技能: %d	22edb,25750	
+cc798	Total %s level: %d	%sの合計レベル: %d	23026,25895	
+cc7b0	Fire Creations	炎の創造体	2316d	
+cc7c0	Battle Creations	戦闘の創造体	231f4	
+cc7d8	Magic Creations	魔法の創造体	2326b	
+cc7e8	Special Creations	特殊な創造体	232f0	
+cc800	%s  Level: %d Essence: %d	%s  レベル: %d エッセンス: %d	23492	
+cc820	Strength Upgrade	筋力強化	24211	
+cc840	Gives the creation one more level and one more point of Strength.	創造体のレベルと筋力が1ずつ上がる。	24325	
+cc888	Dexterity Upgrade	敏捷強化	23ef3	
+cc8a0	Gives the creation one more level and one more point of Agility.	創造体のレベルと敏捷が1ずつ上がる。	24007	
+cc8e8	Magical Skill Upgrade	魔力強化	23bd5	
+cc900	Gives the creation one more level and one more point of Magical Skill.	創造体のレベルと魔力が1ずつ上がる。	23ce9	
+cc948	Endurance Upgrade	持久力強化	238bc	
+cc960	Gives the creation one more level and one more point of Endurance.	創造体のレベルと持久力が1ずつ上がる。	239d2	
+cc9a4	Type	種類	24ee7	
+cc9b0	Level: %d	レベル: %d	24f3f	
+cc9c0	Essence Cost: %d	エッセンスコスト: %d	24f73	
+cc9d8	Health: %d/%d	体力: %d/%d	24f8e	
+cc9e8	Strength	筋力	24fca	
+cc9f8	Agility	敏捷	25014	
+cca00	Magical Skill	魔力	2502d,259f4	
+cca10	Endurance	持久力	25046	
+cca20	Control Level	制御レベル	2505f	
+cca30	Perfect (%d)	完璧 (%d)	2509c	
+cca40	Strong (%d)	強い (%d)	250af	
+cca50	Adequate (%d)	普通（%d）	250be	
+cca60	Weak (%d)	弱い（%d）	250cd	
+cca70	Poor (%d)	低い（%d）	250d6	
+cca80	Very Poor (%d)	非常に低い（%d）	250e3	
+cca90	Each point makes magical abilities 5%% more effective and makes cooldowns pass 5%% faster.	1ポイントごとに魔法の能力の効果が5%%上がり、再使用までの時間が5%%早く過ぎます。	25b1d	
+ccaf0	Absorb Creation	創造体を吸収	25d36	
+ccb00	Instantly destroy this creation. Recover half its essence cost.	この創造体を即座に消し去ります。作成に使ったエッセンスの半分が戻ります。	25e3a	
+ccb40	Save Game: Drop your carried item first.	セーブ: 先に手に持っているアイテムを置く必要がある。	262f7	
+ccb70	Save Game: You can't save during combat.	セーブ: 戦闘中はセーブできない。	25f90	
+ccba0	Saved Game	セーブデータ	26471,33506	
+ccbb0	Load: Game loaded.	ロード: ゲームをロードした。	269f4	
+ccbc8	Save Your Game	ゲームをセーブ	26dfb	
+ccbd8	Load a Saved Game	セーブデータをロード	26df2	
+ccc24	Empty	空き	27388	
+ccc30	Empty Quicksave (F3 to use)	クイックセーブ空き（F3で使用）	27391	
+ccc50	Empty Autosave	オートセーブ空き	27347,275bb	
+ccc98	The name is too short.	名前が短すぎる。	27b11	
+cccb0	Name can't start with a space.	名前の先頭にスペースは使えない。	27b2e	
+cccd0	Name can't end with a space.	名前の末尾にスペースは使えない。	27b4d	
+ccd00	You have changed one of the game's flags. Please only do this if you're sure you know what you're doing.	ゲームのフラグを変更した。自分が何をしているのか確実に分かっている場合にのみ行うこと。	27e03	
+ccd80	Current value of sdf:	SDFの現在値:	27ea4	
+ccde8	Cheat Code Used: Your party is healed.	チートコード使用: パーティーの体力が回復した。	28108	
+cce20	Cheat Code Used: Your party is recharged.	チートコード使用: パーティーの精神力が回復した。	28263	
+cce60	Cheat Code Used: Your party is blessed.	チートコード使用: パーティーが祝福を受けた。	2835b	
+ccea8	Cheat Code Used: You have gained experience.	チートコード使用: 経験値を得た。	28673	
+ccee0	Cheat Code Used: Ka-Ching!	チートコード使用: チャリーン！	28703	
+ccf10	Information: All characters will now show up on your automap.	情報: すべてのキャラクターがオートマップに表示されるようになった。	287eb	
+ccf60	Information: Only characters you can see will show up on your automap.	情報: 見えているキャラクターだけがオートマップに表示されるようになった。	2885b	
+ccfd0	Information: You are in Zone %d, %s. Your main character's location is: X = %d, Y = %d.	情報: 現在地はゾーン%d、%s。主人公の位置: X = %d、Y = %d。	2895c	
+cd048	Cheat Code Used: This region is now clear.	チートコード使用: この地域を制圧済みにした。	28a5a	
+cd078	Cheat Code: This region is already clear.	チートコード: この地域はすでに制圧済み。	28a63	
+cd0b8	Happy Halloween, Charlie Brown.	ハッピーハロウィン、チャーリー・ブラウン。	28ad5	
+cd0f0	Cheat Code Used: All angry regions have forgotten your crimes. Go to a different region to get all changes to happen.	チートコード使用: 敵意を抱いていたすべての地域があなたの罪を忘れた。すべての変化を反映させるには、別の地域へ移動すること。	28c03	
+cd178	Cheat Code Used: Serviles now think you love them.	チートコード使用: サーヴァイルたちは、あなたが彼らを愛していると思うようになった。	28d43	
+cd1c0	Cheat Code Used: Serviles now think you want to control them.	チートコード使用: サーヴァイルたちは、あなたが彼らを支配したがっていると思うようになった。	28db3	
+cd210	Cheat Code Used: You are no longer allied with a servile sect. You can rejoin any of them.	チートコード使用: サーヴァイルの派閥との同盟が解消された。どの派閥にも加わり直せる。	28e1e	
+cd270	New creation name:	創造体の新しい名前:	6d3c0	
+cd288	New character name:	キャラクターの新しい名前:	6d3b7	
+cd2a0	What do you want?	何が望みだ？	6d3ae	
+cd2b8	Pick up how many?	いくつ拾う？	6d3a5	
+cd2d0	Sell how many?	いくつ売る？	6d39c	
+cd2e0	Geneforge	ジーンフォージ	6d4d9	
+cd358	Recorded in %s:	%sで記録:	299cc,2b205	
+cd368	Tutorial Message	チュートリアル	29a67	
+cd380	Servant Mind	奉仕の頭脳	29e14	
+cd398	You have %d coins.	%dコインを持っている。	2a7ac	
+cd420	Recorded:	記録:	2b1ce,2b1da+8	
+cd430	Special Encounter	特別な出来事	2b252	
+cd444	Record	記録	2bf3f	
+cd458	Geneforge Instructions	ジーンフォージの遊び方	2d2fd	
+cd470	Your Journal	日誌	2d296	
+cd480	Journal	日誌	2d3bd	
+cd488	Special Items	特別なアイテム	2d438	
+cd498	Current Quests	進行中のクエスト	2d4a0	
+cd4a8	Codex	図鑑	2d54f	
+cd4b0	Select a topic to the left.	左の項目を選んでください。	2d6e1	
+cd4d0	[Empty]	［空］	2d855	
+cd4d8	Delete	削除	2dc08	
+cd4e0	Geneforge Settings	ジーンフォージの設定	2e828	
+cd4f8	Customize Keyboard	キー設定	2e842	
+cd510	Gameplay Settings	ゲームプレイ設定	2e92b	
+cd528	Difficulty:	難易度:	2e937	
+cd538	Load a saved game to change this.	変更するにはセーブデータをロードしてください。	2e951	
+cd55c	Casual	カジュアル	2e9b3	
+cd564	Normal	ノーマル	2e9a2	
+cd570	Veteran	ベテラン	2e991	
+cd578	Torment	トーメント	2e980	
+cd580	Scrolling Speed:	スクロール速度:	2e9c4	
+cd594	Fast	速い	2ea70	
+cd59c	Slow	遅い	2e9f1	
+cd5a8	Warning Before Pause In Combat:	戦闘中の一時停止前に警告:	2ea02	
+cd5c8	On	オン	2ea37	
+cd5cc	Off	オフ	2ea26	
+cd5d0	Ability Animation Speed:	能力アニメーションの速度:	2ea48	
+cd5f0	Cursor At Screen Edge Scrolls View:	画面端のカーソルで視点をスクロール:	2ea81	
+cd614	Yes	はい	2eab6	
+cd618	No	いいえ	2eaa5	
+cd620	Graphics and Game Window Size	グラフィックとウィンドウサイズ	2eacb	
+cd640	Full Screen or Window:	フルスクリーン/ウィンドウ:	2ead7	
+cd658	Full Screen (Changes on restart.)	フルスクリーン（再起動後に反映）	2eb0c	
+cd680	Windowed (Changes on restart.)	ウィンドウ（再起動後に反映）	2eafb	
+cd6a0	Graphics Extra Details:	追加の描画要素:	2eb1d	
+cd6b8	Draw All	すべて表示	2eb52	
+cd6c8	Don't Draw	表示しない	2eb41	
+cd6d8	Game Magnification:	表示倍率:	2eb63	
+cd6f0	Larger Play Area	プレイ領域を広く	2ebb7	
+cd708	Magnified	拡大	2eba6	
+cd718	More Magnified	さらに拡大	2eb95	
+cd728	Full Combat Grid:	戦闘グリッドの全体表示:	2ebc8	
+cd73c	Draw	表示	2ebf0	
+cd748	Sound Settings	サウンド設定	2ec05	
+cd758	Sound Volume:	音量:	2ec11	
+cd7a0	Background Sounds:	環境音:	2eca7	
+cd7b8	Set Keyboard Shortcuts	ショートカットキーの設定	2ecc7	
+cd7d0	No Shortcut	ショートカットなし	2ee7d	
+cd7e8	%s - Type Shortcut	%s――キーを入力	2eec5	
+cd800	        Restore Defaults	        初期設定に戻す	2ef75	
+cd820	        Edit Game Settings	        ゲームの設定を変更	2efdc	
+cd840	Type the new keyboard shortcut, or press Escape to not have a shortcut. You can use the Shift, Control, or Option key.	新しいショートカットキーを押してください。ショートカットを設定しない場合はEscキーを押してください。Shift、Control、Optionキーも使えます。	2f026	
+cd8c0	Select a command to change (or remove) the keyboard shortcut. Some combinations (all Control keys and Shift-D) are reserved. Press the OK button when done.	ショートカットキーを変更（または削除）するコマンドを選んでください。一部の組み合わせ（Controlキーとの組み合わせすべてとShift-D）は予約されています。終わったらOKボタンを押してください。	2f07f	
+cd960	Unavailable in demo.	体験版では利用できません。	3052e	
+cd980	All locations you have learned about are displayed on the map. Drag the map to see all of it. Select the region to travel to.	知っている場所はすべて地図に表示されます。地図をドラッグすると全体を見られます。移動先の地域を選んでください。	307a9	
+cda00	All locations you have learned about are displayed on the map. Drag the map to see all of it.	知っている場所はすべて地図に表示されます。地図をドラッグすると全体を見られます。	3082a	
+cda60	You won't be able to travel to all locations until you purchase Geneforge.	ジーンフォージを購入するまで、すべての場所には移動できません。	30846	
+cdab0	Select screen to skip intro.	画面クリックでスキップ	31872,31880+10,31868+18,3188d+1c	
+cdad0	Select screen to continue.	画面をクリックすると続きます。	31c04	
+cdc28	Quicksave (F4 to load)	クイックセーブ（F4でロード）	7a5df	
+cdc40	Quicksave: Done. (Press F4 to load Quicksave game.)	クイックセーブ: 完了。（F4キーでクイックセーブをロードします。）	7a5eb	
+cdd00	Save Error: Couldn't write to file. Try saving in a different slot. Error 1.	セーブエラー: ファイルに書き込めなかった。別のスロットにセーブし直すこと。エラー1。	33b2a	
+cdda8	Save Error: Couldn't open data file.	セーブエラー: データファイルを開けなかった。	33bd2	
+cddd0	Save Error: Couldn't save some data. Try saving in a different slot. Error 5.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー5。	33c13	
+cde20	Save Error: Couldn't save some data. Try saving in a different slot. Error 5b.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー5b。	33c3b	
+cde70	Save Error: Couldn't save some data. Try saving in a different slot. Error 6.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー6。	34428	
+cdec0	Save Error: Couldn't save some data. Try saving in a different slot. Error 7.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー7。	3441f	
+cdf10	Save Error: Couldn't save some data. Try saving in a different slot. Error 8.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー8。	34416	
+cdf60	Save Error: Couldn't save some data. Try saving in a different slot. Error 9.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー9。	3440d	
+cdfb0	Save Error: Couldn't save some data. Try saving in a different slot. Error 10.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー10。	343fd	
+ce000	Save Error: Couldn't save some data. Try saving in a different slot. Error 11.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー11。	343ed	
+ce050	Save Error: Couldn't save some data. Try saving in a different slot. Error 12.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー12。	33e24	
+ce0a0	Save Error: Couldn't save some data. Try saving in a different slot. Error 13.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー13。	33e56	
+ce0f0	Save Error: Couldn't save some data. Try saving in a different slot. Error 13b.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー13b。	33f28	
+ce140	Save Error: Couldn't save some data. Try saving in a different slot. Error 14.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー14。	343dd	
+ce190	Save Error: Couldn't save some data. Try saving in a different slot. Error 15.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー15。	343d4	
+ce1e0	Save Error: Couldn't save some data. Try saving in a different slot. Error 16.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー16。	3402d	
+ce230	Save Error: Couldn't save some data. Try saving in a different slot. Error 17.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー17。	34073	
+ce2d8	Save Error: Couldn't open items file.	セーブエラー: アイテムファイルを開けなかった。	34122	
+ce300	Save Error: Couldn't save some data. Try saving in a different slot. Error 41.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー41。	3415a	
+ce3a8	Save Error: Couldn't open journal file.	セーブエラー: 日誌ファイルを開けなかった。	34202	
+ce3d0	Save Error: Couldn't save some data. Try saving in a different slot. Error 51.	セーブエラー: 一部のデータをセーブできなかった。別のスロットにセーブし直すこと。エラー51。	343c3	
+ce420	Save: Game saved.	セーブ: ゲームをセーブした。	34349	
+ce438	Game saved.	ゲームをセーブした。	343a4	
+ce470	Load Error: Couldn't load from file. This saved game is damaged. Error 21.	ロードエラー: ファイルから読み込めなかった。このセーブデータは壊れている。エラー21。	345c5	
+ce4c0	Load Error: Couldn't open data file.	ロードエラー: データファイルを開けなかった。	3467f	
+ce4f0	Load Error: Couldn't load some data. This saved game is damaged. Error 25.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー25。	346d9	
+ce540	Load Error: Couldn't load some data. This saved game is damaged. Error 25b.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー25b。	34731	
+ce590	Load Error: Couldn't load some data. This saved game is damaged. Error 26.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー26。	3514a	
+ce5e0	Load Error: Couldn't load some data. This saved game is damaged. Error 27.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー27。	35131	
+ce630	Load Error: Couldn't load some data. This saved game is damaged. Error 28.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー28。	35118	
+ce680	Load Error: Couldn't load some data. This saved game is damaged. Error 29.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー29。	350ff	
+ce6d0	Load Error: Couldn't load some data. This saved game is damaged. Error 30.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー30。	350e6	
+ce720	Load Error: Couldn't load some data. This saved game is damaged. Error 31.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー31。	350cd	
+ce770	Load Error: Couldn't load some data. This saved game is damaged. Error 32.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー32。	3495f	
+ce7c0	Load Error: Couldn't load some data. This saved game is damaged. Error 33.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー33。	3499e	
+ce810	Load Error: Couldn't load some data. This saved game is damaged. Error 34.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー34。	350b1	
+ce860	Load Error: Couldn't load some data. This saved game is damaged. Error 35.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー35。	35095	
+ce8b0	Load Error: Couldn't load some data. This saved game is damaged. Error 36.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー36。	34c09	
+ce900	Load Error: Couldn't load some data. This saved game is damaged. Error 37.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー37。	34cd3	
+ce950	Load Error: Couldn't open items file.	ロードエラー: アイテムファイルを開けなかった。	34def	
+ce980	Load Error: Couldn't load some data. This saved game is damaged. Error 41.	ロードエラー: 一部のデータを読み込めなかった。このセーブデータは壊れている。エラー41。	34e4b	
+ceab0	Unable to make SDL renderer.	SDLレンダラーを作成できない。	37e71	
+cead8	Space	スペース	390ac	
+ceae0	Del	Del	390c1	
+ceae4	Home	Home	390d6	
+ceaec	End	End	390eb	
+ceaf0	Pg Up	PgUp	39100	
+ceaf8	Pg Dn	PgDn	39112	
+ceb00	Esc	Esc	39124	
+ceb08	Shift+	Shift+	391bb	
+ceb10	Cntrl+	Ctrl+	391b2	
+ceb18	Alt+	Alt+	391a9	
+ceb20	Command+	Command+	391a0	
+cec3c	Sell	売却	4a5d8	
+cec48	Currently Using:	使用中:	4ae10	
+cec60	Value: %d.	価値: %d。	4be79	
+cec70	 Weight: 1 lb.	 重さ: 1ポンド。	4bea1	
+cec80	 Weight: %d lbs.	 重さ: %dポンド。	4bee4	
+cec98	 Weight: %d.%d lbs.	 重さ: %d.%dポンド。	4bf0c	
+cecb0	%s%s Amount: %d.	%s%s 数量: %d。	4bfc2	
+cecc8	%s%s Charges: %d	%s%s 使用回数: %d	4bfd3	
+cece0	Can't equip this item.	このアイテムは装備できない。	4c108,4c2b6	
+cecf8	Minimum Melee Skill: 	必要な近接武器技能: 	4c1c3	
+ced10	Minimum Missile Skill: 	必要な射撃武器技能: 	4c377	
+ced28	Physical Armor: +%d%%	物理防御: +%d%%	4c40c	
+ced40	Magical Armor: +%d%%	魔法防御: +%d%%	4c4fd	
+ced58	Charm: Works while in pack.	お守り: 持っているだけで効果がある。	4c651	
+ced80	%s%% physical armor.	物理防御%s%%。	4c74d	
+ced98	%s%% to haste chance.	加速の発生率%s%%。	4c7c6	
+cedb0	%s%% to hit chance.	命中率%s%%。	4c7d6	
+cedc8	%s%% to Hostile Effect Resistance.	有害効果への耐性%s%%。	4c7e9	
+cedf0	%s%% to Energy Resistance.	エネルギー耐性%s%%。	4c7fc	
+cee10	%s%% to Fire Resistance.	炎耐性%s%%。	4c80f	
+cee30	%s%% to Poison Resistance.	毒耐性%s%%。	4c822	
+cee50	%s%% to Acid Resistance.	酸耐性%s%%。	4c835	
+cee70	%s%% to Curse Resistance.	呪い耐性%s%%。	4c848	
+cee90	%s%% to Mind Effect Resistance.	精神攻撃への耐性%s%%。	4c85b	
+ceeb0	%s%% to Cold Resistance.	冷気耐性%s%%。	4c86e	
+ceed0	%s%% chance to evade attacks.	攻撃の回避率%s%%。	4c881	
+ceef0	%s%% to vitality recovery.	活力の回復%s%%。	4c894	
+cef10	%s%% less time for abilities to recharge.	能力の再使用時間%s%%短縮。	4c8a7	
+cef40	%s%% to melee damage.	近接ダメージ%s%%。	4c8ba	
+cef58	%s%% to magical damage.	魔法ダメージ%s%%。	4c8cd	
+cef70	%s%% to blessings/curses you cause.	自分がかける祝福・呪いの効果%s%%。	4c8e0	
+cef98	%s%% to healing.	回復効果%s%%。	4c8f3	
+cefb0	%s%% to missile damage.	射撃ダメージ%s%%。	4c906	
+cefc8	%s%% to critical hit chance.	会心率%s%%。	4c919	
+cefe8	%s%% chance to parry.	受け流しの確率%s%%。	4c92c	
+cf000	%s%% chance to riposte.	反撃の確率%s%%。	4c93f	
+cf018	%s%% to Stun Resistance.	気絶への耐性%s%%。	4c952	
+cf038	%s to %s.	%2$s%1$s。	4c992	
+cf048	%s%% creation physical armor.	創造体の物理防御%s%%。	4caea	
+cf068	%s%% to creation haste chance.	創造体の加速の発生率%s%%。	4cb66	
+cf088	%s%% to creation hit chance.	創造体の命中率%s%%。	4cb76	
+cf0a8	%s%% to creation Hostile Effect Resistance.	創造体の有害効果への耐性%s%%。	4cb89	
+cf0d8	%s%% to creation Energy Resistance.	創造体のエネルギー耐性%s%%。	4cb9c	
+cf100	%s%% to creation Fire Resistance.	創造体の炎耐性%s%%。	4cbaf	
+cf128	%s%% to creation Poison Resistance.	創造体の毒耐性%s%%。	4cbc2	
+cf150	%s%% to creation Acid Resistance.	創造体の酸耐性%s%%。	4cbd5	
+cf178	%s%% to creation Curse Resistance.	創造体の呪い耐性%s%%。	4cbe8	
+cf1a0	%s%% to creation Mind Effect Resistance.	創造体の精神攻撃への耐性%s%%。	4cbfb	
+cf1d0	%s%% to creation Cold Resistance.	創造体の冷気耐性%s%%。	4cc0e	
+cf1f8	%s%% creation chance to evade attacks.	創造体の攻撃の回避率%s%%。	4cc21	
+cf220	%s%% to creation vitality recovery.	創造体の活力の回復%s%%。	4cc34	
+cf248	%s%% less time for creation abilities to recharge.	創造体の能力の再使用時間%s%%短縮。	4cc47	
+cf280	%s%% to creation melee damage.	創造体の近接ダメージ%s%%。	4cc5a	
+cf2a0	%s%% to creation magical damage.	創造体の魔法ダメージ%s%%。	4cc6d	
+cf2c8	%s%% to creation blessings/curses.	創造体の祝福・呪いの効果%s%%。	4cc80	
+cf2f0	%s%% to creation healing.	創造体の回復効果%s%%。	4cc93	
+cf310	%s%% to creation missile damage.	創造体の射撃ダメージ%s%%。	4cca6	
+cf338	%s%% to creation critical hit chance.	創造体の会心率%s%%。	4ccb9	
+cf360	%s%% creation chance to parry.	創造体の受け流しの確率%s%%。	4cccc	
+cf380	%s%% creation chance to riposte.	創造体の反撃の確率%s%%。	4ccdf	
+cf3a8	%s%% to creation Stun Resistance.	創造体の気絶への耐性%s%%。	4ccf2	
+cf3d0	%s to creation %s.	創造体の%2$s%1$s。	4cd32	
+cf3e8	Basic Attack: %s	基本攻撃: %s	4d071,4d2d2	
+cf400	Ability: %s	能力: %s	4d06a	
+cf410	Not Yours! - This is not your property. If you steal it when a friendly character can see you, you might anger the town.	他人の物！――これはあなたの物ではありません。友好的なキャラクターに見られているときに盗むと、町の人々を怒らせるかもしれません。	4d6d3	
+cf490	 coins.	コイン。	4da19,4e30f,4e844	
+cf498	You get 	入手: 	4da44	
+cf4a4	 coins	コイン	4dad6	
+cf4ac	 for 	、代金	4e2ea	
+cf4b8	You Sell: 	売却: 	4e2f6	
+cf4c8	You sell all you can in your junk bag for 	がらくた袋の中の売れる物をすべて売った: 	4e856	
+cf518	 by 	 	1cd12,1d0f9,50883	
+cf520	 increases 	の上昇: 	1cd26,50899	
+cf530	 decreases 	の低下: 	1d10d,508a8	
+cf540	 is now level 	はレベル	50c37	
+cf550	Level up!	レベルアップ！	50cb1	
+cf570	Evade!	回避！	54d89	
+cf578	Enemy stops you!	敵に阻まれた！	54e02	
+cf590	Stopped!	阻止された！	54df9	
+cf5a0	Move: Your route is blocked.	移動: 道がふさがっている。	55365	
+cf630	Move: You can't move in a combat round after you've attacked, used an ability, or been stopped by an enemy. (Click the character or press the space bar to end your turn early.)	移動: 戦闘ラウンド中、攻撃したり能力を使ったり敵に阻まれたりした後は移動できない。（キャラクターをクリックするかスペースキーを押すと、ターンを早めに終えられます。）	5b6ff,7c252	
+cf6e8	Attack: You can only try to attack a foe that you can see.	攻撃: 攻撃できるのは見えている敵だけだ。	5bbc1	
+cf728	Attack: This foe is too far away to attack. Move closer.	攻撃: この敵は遠すぎて攻撃できない。近づくこと。	5bbdc	
+cf768	No more thorns.	トゲが尽きた。	5bd64	
+cf778	Attack: You are out of the ammunition this baton uses.	攻撃: この棍棒が使う弾薬が尽きている。	5bd7a	
+cf7b0	Reload baton.	棍棒に弾を込める。	5bde0	
+cf7c0	Attack: This character doesn't have a missile attack.	攻撃: このキャラクターには飛び道具の攻撃がない。	5be48	
+cf800	You can't use this missile against a foe who is next to you. Switch to your melee weapon to attack it.	隣にいる敵にはこの飛び道具は使えない。攻撃するには近接武器に持ち替えること。	5c00e	
+cf868	 flees in terror!	は恐怖で逃げ出した！	5d418,5d58a	
+cf880	 goes berserk!	は狂乱状態になった！	5d576	
+cf890	 is paralyzed with fear.	は恐怖ですくみ上がった。	5d818	
+cf8b0	Charge Attack: You need a clear path to your target to use this ability.	突撃: この能力を使うには、対象までさえぎるもののない道が必要だ。	5de7f	
+cf900	Can't reach target.	対象に届かない。	5dc72	
+cf918	No clear space next to that target.	その対象の隣に空いている場所がない。	5e0aa	
+cf940	Move: Can't get there from where you are.	移動: 今いる場所からはそこへ行けない。	5e4fd,9a20c,9aa50	
+cf970	The baton sprays out a cloud of spores.	棍棒から胞子の雲が噴き出した。	5f4a6	
+cf998	Eat Food: You are still full.	食事: まだ満腹だ。	5f539	
+cf9b8	: Select target (or hit Escape to cancel).	: 対象を選んでください（Escapeキーで取り消し）。	5f769,5f7b8	
+cf9e8	: Select target space (or hit Escape to cancel).	: 対象の場所を選んでください（Escapeキーで取り消し）。	5f8ca,5f919	
+cfa20	: Select friendly character (or hit Escape to cancel).	: 味方のキャラクターを選んでください（Escapeキーで取り消し）。	5fa18,5fa67,5fb5f,5fbb7	
+cfa88	 is healed for 	は体力が回復した: 	60f57	
+cfa98	Heal 	治癒 	60f77	
+cfaa0	 Energy.	の精神力を得た。	60ff8	
+cfab0	 gains 	は	61020,61118	
+cfab8	 Energy	 精神力	6102f	
+cfac0	 Essence.	のエッセンスを得た。	610f5	
+cfad0	 Essence	 エッセンス	61128	
+cfadc	Cured	治療	615cb	
+cfae8	 is cured.	の状態異常が治った。	615f9	
+cfb20	 resists 	は抵抗した: 	618d3	
+cfb30	 resisted.	は抵抗した。	618e2	
+cfb40	 turns.)	ターン)	619a8	
+cfb50	 gets status: 	に状態異常: 	619b4,619ce	
+cfb60	 turn.)	ターン)	619c2	
+cfb68	 unaffected by 	は影響を受けない: 	619fc	
+cfb78	Lose Turn	行動不能	61a2b,61aa4	
+cfb88	Frost Aura!	冷気のオーラ！	6282e	
+cfb98	Enraged!	激昂！	629a4	
+cfba8	Maddening Aura!	狂気のオーラ！	62b7d	
+cfbb8	Searing Radiance!	灼熱の放射！	62eab	
+cfbd0	 feels incredibly sluggish.	はひどく体が重くなった。	63205	
+cfbf0	Moving Slowly	減速	6321d	
+cfc00	Dazed - Miss Turn	幻惑――行動不能	633ed	
+cfc18	Stunned - Miss Turn	気絶――行動不能	63446	
+cfc30	 disappears.	は消え去った。	63c63	
+cfc40	A summoned 	召喚された	63c6a	
+cfca0	Shielded!	防護！	640f2	
+cfcb0	Immune!	無効！	64134	
+cfcb8	 takes no damage.	はダメージを受けない。	6416e	
+cfcd0	Cloak saves life!	マントが命を救った！	64466	
+cfce8	 points damage.	のダメージ。	6459d	
+cfcf8	 takes 	に	645a9	
+cfd00	 points magical damage.	の魔法ダメージ。	64567	
+cfd18	 points fire damage.	の炎ダメージ。	64570	
+cfd30	 points disruption damage.	の撹乱ダメージ。	64579	
+cfd50	 points poison damage.	の毒ダメージ。	64582	
+cfd68	 points acid damage.	の酸ダメージ。	6458b	
+cfd80	 points cold damage.	の冷気ダメージ。	64594	
+cfd98	%s takes %d points of physical damage. (%d blocked.)	%sは%dの物理ダメージを受けた。（%dを防いだ）	64509	
+cfdd0	%s takes %d points of magical damage. (%d resisted.)	%sは%dの魔法ダメージを受けた。（%dに抵抗）	644ca	
+cfe08	%s takes %d points of fire damage. (%d resisted.)	%sは%dの炎ダメージを受けた。（%dに抵抗）	644d3	
+cfe40	%s takes %d points of disruption damage. (%d resisted.)	%sは%dの撹乱ダメージを受けた。（%dに抵抗）	644dc	
+cfe78	%s takes %d points of poison damage. (%d resisted.)	%sは%dの毒ダメージを受けた。（%dに抵抗）	644e5	
+cfeb0	%s takes %d points of acid damage. (%d resisted.)	%sは%dの酸ダメージを受けた。（%dに抵抗）	644ee	
+cfee8	%s takes %d points of cold damage. (%d resisted.)	%sは%dの冷気ダメージを受けた。（%dに抵抗）	644f7	
+cff20	%s takes %d points of damage. (%d resisted.)	%sは%dのダメージを受けた。（%dに抵抗）	64500	
+cff50	Equip: Failed. No room in pack to replace equipped item.	装備: 失敗。装備中のアイテムと入れ替える空きが持ち物にない。	65e1f	
+cffc8	You are encumbered! (You're wearing too much heavy equipment.)	重量超過！（重い装備を身に着けすぎている。）	66822	
+d0020	Summon Failed: No room in zone for new creatures.	召喚失敗: このエリアには新たな生き物を置く余地がない。	67714	
+d0058	Summon Failed: No room for new creature.	召喚失敗: 新たな生き物を置く場所がない。	6779f	
+d00a0	 regains consciousness.	は意識を取り戻した。	685cc	
+d00b8	. No room to place.	。置く場所がない。	68559	
+d00d0	Can't revive 	蘇生できない: 	68575	
+d0108	  (You're too high level to get experience from this.)	  （レベルが高すぎるため、これでは経験値を得られない。）	68989	
+d0140	You receive experience. (	経験値を得た。(	68a0c	
+d015c	XP +	経験値+	68a99	
+d0188	You haven't learned this spell yet.	この呪文はまだ習得していない。	692cd	
+d01b0	Your %s skill must be %d to use this ability.	この能力を使うには%sの技能が%d必要だ。	69374	
+d01e0	You can't use this ability for %d more turn.	あと%dターンはこの能力を使えない。	693d0	
+d0210	You can't use this ability for %d more turns.	あと%dターンはこの能力を使えない。	693e4	
+d0240	You don't have enough essence to use this ability.	この能力を使うにはエッセンスが足りない。	69426	
+d0278	You must be at full energy to use this ability.	この能力を使うには精神力が満タンでなければならない。	69474	
+d02a8	You don't have enough energy left to use this ability.	この能力を使うには精神力が足りない。	69480	
+d02e0	Statistics:	能力値:	69685:r	
+d02f0	  Level: %d   Health: %d/%d	  レベル: %d   体力: %d/%d	6970a	
+d0310	Friendly	友好	69845:r	
+d0320	Neutral	中立	698e5:r	
+d0328	Hostile	敵対	6997b:r	
+d0330	  Armor: %d%%	  防御: %d%%	69b0f	
+d0350	Statuses:	状態:	69c7e	
+d0370	Zone Name	ゾーン名	120a,1247	
+d037c	Unused	未使用	6af4a,6b2ea,9daaa,9db2f,9db8f,9dbfe,9dcbb,9dd6b,9ddbb	
+d0398	 is swept under the water and drowns!	は水にのまれて溺れた！	6c46b	
+d03c0	 is caught by the lava and burns to a cinder!	は溶岩にのまれて燃え尽きた！	6c478	
+d03f0	         See Stats/Training Window	         能力値/訓練画面を参照	6e8de,6e944	
+d0418	Health: 	体力: 	6f4a3,6fc04	
+d0428	Energy: 	精神力: 	6f4d9	
+d0438	Essence: 	エッセンス: 	6f501	
+d0448	Essence used in creations: 	創造体に使用中のエッセンス: 	6f5bb	
+d0468	Drag character to change roster order.	キャラクターをドラッグすると名簿の並び順を変えられます。	6f6dd,6fc9a	
+d0490	AP: 1	AP: 1	6f7a2,6fd55	
+d0498	AP: %d	AP: %d	6f794,6fd47	
+d04a0	Make Creation	創造体を作る	6ffd8	
+d04b0	Make Creation: Finish what you are doing first.	創造体を作る: まず今していることを終えなければならない。	70406	
+d04e0	Make Creation: You can't concentrate on making a creation when an enemy is visible.	創造体を作る: 敵が見えている間は、創造体作りに集中できない。	7044b	
+d0538	Give Item: You can't give items to creations.	アイテムを渡す: 創造体にはアイテムを渡せない。	7034f	
+d0568	Give Item: Your pack is full.	アイテムを渡す: 持ち物がいっぱいだ。	703e1	
+d0588	You can't use this ability on an unconscious character.	意識のないキャラクターにはこの能力を使えない。	70184	
+d05c0	Turns Remaining: %d.	残り%dターン	70921	
+d05d8	Start Combat	戦闘開始	710f2,71178	
+d05e8	End Combat	戦闘終了	71006,7106a	
+d05f8	Default Attack:	既定の攻撃:	714c5,716d2	
+d0608	  Melee Weapon	  近接武器	7158f,715f7	
+d0618	  Missile Weapon	  飛び道具	71b44,71bca	
+d0630	  Firebolt	  火炎弾	717b2,71810	
+d0640	  No Missile Attack	  飛び道具なし	71943	
+d0658	Use Ability	能力を使う	71d7a,71e52	
+d0668	Default attack is now melee weapon.	既定の攻撃を近接武器にした。	7256a	
+d0690	Default: Main Weapon	既定: 主武器	7258b	
+d06a8	Default Ability: This creation doesn't have a missile attack.	既定の能力: この創造体は遠隔攻撃を持っていない。	723fc	
+d06e8	Default attack is now missile weapon.	既定の攻撃を飛び道具にした。	724a9,72508	
+d0710	Default: Firebolt	既定: 火炎弾	724c2	
+d0728	Default: Missile Weapon	既定: 飛び道具	72521	
+d0740	Use Ability: Not until the current spell/ability is done.	能力を使う: 今の呪文・能力が終わるまで使えない。	722af	
+d0780	Use Ability: Finish what you're doing first.	能力を使う: まず今していることを終えなければならない。	722a6	
+d07b0	Shortcut: 	ショートカット: 	732d1,73544	
+d07c0	To clear this Quick Use button, Right-click or Control-click it.	このクイック使用ボタンを空にするには、右クリックするか、Controlキーを押しながらクリックします。	73365,73612	
+d0808	Empty Quick Use slot.	クイック使用スロット（空）	73716	
+d0820	Select to set to an ability or item.	選ぶと能力かアイテムを設定できます。	737a7	
+d0848	Quick Use: Not until the current spell/ability is done.	クイック使用: 今の呪文・能力が終わるまで使えない。	73b21	
+d0880	Open/Close Map Window	マップ画面を開く/閉じる	741a9	
+d0898	Toggle Formation	隊列の切り替え	742b0	
+d08b0	World Map	ワールドマップ	743dd,74438	
+d08c0	Journal/Quest Log	日誌/クエスト	74572,745cd	
+d08d8	Save/Load/Quit Menu (Escape)	セーブ/ロード/終了メニュー (Escape)	746fb	
+d08f8	Hold Tab key for more details.	Tabキーを押し続けると詳細を表示します。	75a03	
+d0918	Walk: %d	移動: %d	764a7	
+d0928	Action: Wait for ability to finish happening first.	行動: 能力の発動が終わるまで待たなければならない。	77c65	
+d0960	Welcome to Geneforge! These messages will pop up to help you learn to play the game. Your character is on the dock. Select a nearby space to move to it.	ジーンフォージへようこそ！　このメッセージは、ゲームの遊び方を覚えられるように表示されます。あなたのキャラクターは桟橋にいます。近くの場所を選ぶと、そこへ移動します。	78c72	
+d0a00	Can't Quicksave during combat.	戦闘中はクイックセーブできない。	7a5bd	
+d0a20	Load Quicksave: This will cause you to lose your progress. Press F4 again to load your Quicksave game.	クイックセーブをロード: 今の進行状況は失われる。もう一度F4キーを押すと、クイックセーブしたゲームをロードする。	7a631	
+d0a90	Quicksave: Nothing in quicksave slot. Press F3 to quicksave game.	クイックセーブ: クイックセーブ枠にデータがない。F3キーでクイックセーブできる。	7a650	
+d0ad8	Action cancelled.	行動を取り消した。	7a82b,7a83d	
+d0af0	Attack: Finish what is happening first.	攻撃: 今起きていることが終わるまで待たなければならない。	7befe	
+d0b18	Talk: You can't talk to charmed characters.	会話: 魅了したキャラクターとは話せない。	7bea2	
+d0b48	Use Object: Only your actual characters can use objects.	使用: 物を使えるのは本来のキャラクターだけだ。	7c089	
+d0b88	Use Object: Only your Shaper can use objects.	使用: 物を使えるのはシェイパーだけだ。	7c0ff	
+d0bb8	Attack: This foe is too far away or not visible.	攻撃: この敵は遠すぎるか、見えていない。	7ba95	
+d0bf0	Attack: This target is not visible to you.	攻撃: この対象は見えていない。	7bad9	
+d0c20	You need to select an empty space to target this ability.	この能力の対象には空いている場所を選ぶ必要がある。	7b9b5	
+d0c60	Use Ability: You need to select an empty space to use this ability.	能力を使う: この能力を使うには空いている場所を選ぶ必要がある。	7c323	
+d0ca8	Use Ability: You can't see this target spot.	能力を使う: その場所は見えない。	7c3d3	
+d0d08	You can only teleport to spaces you have a clear path to.	テレポートできるのは、さえぎるものなく行ける場所だけだ。	7c55a	
+d0d50	Move: You can't move when targeting an ability. (Press Escape to cancel the ability.)	移動: 能力の対象を選んでいる間は移動できない。（Escapeキーで能力を取り消せる。）	7c27d	
+d0da8	Move: You can't move until your ability is completed.	移動: 能力が終わるまで移動できない。	7c1c4	
+d0de0	Action canceled.	行動を取り消した。	7c1fd	
+d0df8	 is active again.	は再び動けるようになった。	7d27d	
+d0e10	SteamUser021	SteamUser021	7d614	
+d0e20	SteamUtils010	SteamUtils010	7d63c	
+d0e30	STEAMUSERSTATS_INTERFACE_VERSION012	STEAMUSERSTATS_INTERFACE_VERSION012	7d674	
+d0e58	ACH_GF_0	ACH_GF_0		e3a88
+d0e68	ACH_GF_1	ACH_GF_1		e3c20
+d0e78	ACH_GF_2	ACH_GF_2		e3db8
+d0e88	ACH_GF_3	ACH_GF_3		e3f50
+d0e98	ACH_GF_4	ACH_GF_4		e40e8
+d0ea8	ACH_GF_5	ACH_GF_5		e4280
+d0eb8	ACH_GF_6	ACH_GF_6		e4418
+d0ec8	ACH_GF_7	ACH_GF_7		e45b0
+d0ed8	ACH_GF_8	ACH_GF_8		e4748
+d0ee8	ACH_GF_9	ACH_GF_9		e48e0
+d0ef8	ACH_GF_10	ACH_GF_10		e4a78
+d0f08	ACH_GF_11	ACH_GF_11		e4c10
+d0f18	ACH_GF_12	ACH_GF_12		e4da8
+d0f28	ACH_GF_13	ACH_GF_13		e4f40
+d0f38	ACH_GF_14	ACH_GF_14		e50d8
+d0f48	ACH_GF_15	ACH_GF_15		e5270
+d0f58	ACH_GF_16	ACH_GF_16		e5408
+d0f68	ACH_GF_17	ACH_GF_17		e55a0
+d0f78	ACH_GF_18	ACH_GF_18		e5738
+d0f88	ACH_GF_19	ACH_GF_19		e58d0
+d0f98	ACH_GF_20	ACH_GF_20		e5a68
+d0fa8	ACH_GF_21	ACH_GF_21		e5c00
+d0fb8	ACH_GF_22	ACH_GF_22		e5d98
+d0fc8	ACH_GF_23	ACH_GF_23		e5f30
+d0fd8	ACH_GF_24	ACH_GF_24		e60c8
+d0fe8	ACH_GF_25	ACH_GF_25		e6260
+d0ff8	ACH_GF_26	ACH_GF_26		e63f8
+d1008	ACH_GF_27	ACH_GF_27		e6590
+d1018	ACH_GF_28	ACH_GF_28		e6728
+d1028	ACH_GF_29	ACH_GF_29		e68c0
+d10a8	Couldnt write preferences file.	Couldnt write preferences file.	7d74d	
+d10c8	Thanks For Playing!	プレイありがとう！	7d91b:r	
+d10e0	This is the demo version of Geneforge 1 - Mutagen, which only contains the first small fraction of the game. The full version is enormous! Your demo saved games will work in the full version, so you won't need to restart the game.	これは「ジーンフォージ1」の体験版で、ゲームのごく最初の部分だけが入っています。製品版は大ボリュームです！　体験版のセーブデータは製品版でも使えるので、最初からやり直す必要はありません。	7d955:r	
+d11d0	By purchasing the full version, you can wander through the over 80 regions of Sucia Island. You'll be exploring strange dungeons, finding powerful treasures and abilities, and reaching one of many endings.	製品版では、スーシア島の80を超える地域を旅できます。奇妙なダンジョンを探索し、強力な宝や能力を見つけ、数あるエンディングのひとつにたどり着きましょう。	7da05:r	
+d12a0	If you want to experience the whole game, you can go to the official Geneforge page to purchase it now. Hope to see you again soon!	ゲームのすべてを体験したい方は、ジーンフォージの公式ページで今すぐ購入できます。またお会いしましょう！	7daa8:r	
+d1328	Sure! Take me there!	ぜひ！　見に行く！	7db49:r	
+d1340	Not right now.	今はやめておく	7db65:r	
+d1350	Medal Earned: %s	メダル獲得: %s	7df7b	
+d1370	Steam must be running to play this game (SteamAPI_Init() failed).	Steam must be running to play this game (SteamAPI_Init() failed).	7e061	
+d13c8	Received stats and achievements from Steam\n	Received stats and achievements from Steam\n	7e2a1	
+d1408	RequestStats - failed, %d\n	RequestStats - failed, %d\n	7e427	
+d1428	Stored stats for Steam\n	Stored stats for Steam\n	7e497	
+d1440	StatsStored - failed, %d\n	StatsStored - failed, %d\n	7e4a0	
+d1460	Stored Achievement for Steam\n	Stored Achievement for Steam\n	7e50c	
+d1570	Scripts%s%s	Scripts%s%s	7ea14	
+d15a0	Failed to load script text.	スクリプトのテキストを読み込めなかった。	7eb35	
+d1660	 in line 	 in line 	7fd6f,7fea8	
+d2aa4	OK.	「わかった。」	86634,866cb	
+d2aa8	I have another question.	「別の質問がある。」	8665a	
+d2ac8	That's all for now.	「今のところは以上だ。」	8669c	
+d2ae0	The conversation ends.	（会話を終える。）	866c4	
+d2c28	This canister can Shape you and improve this ability:	このキャニスターで体を作り変え、この能力を強化できる:	89965:r	
+d2c60	Do you use it?	使用するか？	89b66:r	
+d2c70	Absorb With Blade	刃で吸収する	89c95:r	
+d2e28	You pay %d coins.	%dコインを支払った。	8e1bb	
+d2e40	You gain %d coins.	%dコインを得た。	8e1c4	
+d2e58	You get an item: %s	アイテムを入手: %s	8e219	
+d2e70	You don't have room to carry this item. It falls to the floor.	このアイテムを持ちきれない。床に落ちた。	8e2ae	
+d2eb0	This is a friendly settlement. You are able to rest.	ここは友好的な集落だ。休息できる。	8e41f	
+d3108	West	西	359f6	
+d3110	North	北	35a63	
+d3118	East	東	35a8a	
+d3120	South	南	35aaa	
+d3128	This window is where you can pick up, drop, and equip items.	この画面でアイテムを拾ったり捨てたり装備したりできます。	959a5:r,95af5:r,95c4b:r	
+d3170	Select an item (or type the letter by it) on the ground to move it to your pack. Select it again to pick it up.	地面のアイテムを選ぶ（または横の文字を入力する）と持ち物へ移ります。もう一度選ぶと拾います。	95a85:r	
+d31e0	Now that you have the cloak, select here to have your character equip it ...	マントを手に入れたので、ここを選んでキャラクターに装備させましょう……	95be1	
+d3230	Stand near the cloak on the ground. Then press this button (or type 'g') to get it.	地面のマントの近くに立ち、このボタンを押して（または「g」を入力して）拾いましょう。	95d31	
+d3290	When no enemies are visible, you can end combat mode by pressing this button (or typing 'f').	敵が見えていないときは、このボタンを押す（または「f」を入力する）と戦闘モードを終了できます。	95dbb	
+d32f0	Select the ability you wish to use. For example, select Firebolt. Then select a target to attack.	使いたい能力を選んでください。たとえば火炎弾を選び、攻撃する対象を選びます。	95e49	
+d3360	Using abilities eats up spell energy and essence. Energy comes back over town. Essence is restored back in town.	能力を使うと精神力とエッセンスを消費します。精神力は時間とともに回復し、エッセンスは町で回復します。	95ee6:r	
+d33e0	To use an ability or item, press this button (or type 'a'). Abilities like Bolt of Fire can help you to survive battles.	能力やアイテムを使うには、このボタンを押します（または「a」を入力します）。火炎弾などの能力は、戦闘を生き延びる助けになります。	95f7b	
+d3460	Select one of these slots, type the name for your saved game, and press the 'OK' button to save your game.	スロットを選んでセーブデータの名前を入力し、「OK」ボタンを押すとセーブできます。	96038:r	
+d34d0	Later, you can use the File Menu (or type Control-O) to bring up the Load Game window and load your saved game.	あとでファイルメニューを使う（またはControl-Oを押す）とロード画面が開き、セーブしたゲームを読み込めます。	960c5:r	
+d3540	Finally, if you're in a hurry, you can type F3 to save your game in the Quick Save slot. Later, you can type F4 to load that game.	急いでいるときは、F3キーでクイックセーブ枠にセーブできます。あとでF4キーを押すと、そのゲームをロードできます。	96145:r	
+d35d0	Now that you have played for a while, you should save the game. Press this button to bring up the file menu. (Or type Control-S to save the game directly.)	しばらく遊んだので、ここでセーブしておきましょう。このボタンを押すとファイルメニューが開きます。（Control-Sで直接セーブすることもできます。）	961d8	
+d3670	Each new level gives you 10 Skill Points. Use these to buy higher skills. Mouse over each skill to see what it does. Press the '+' button to improve the skills.	レベルが上がるごとに技能ポイントを10得られます。これを使って技能を上げましょう。各技能にマウスを乗せると効果が表示されます。「+」ボタンで技能を上げられます。	96298:r	
+d3720	One section of skills will be labeled 'Strong'. These skills are far cheaper for you. Focus on these.	技能の一部には「得意」と書かれています。これらはずっと安く上げられるので、重点的に伸ばしましょう。	96326:r	
+d3790	If you want to avoid battles, focus on the General skills like Leadership and Mechanics.	戦闘を避けたい場合は、統率や機械操作などの一般技能を重点的に伸ばしましょう。	963a5:r	
+d37f0	Press this button to train your character.	このボタンを押すと、キャラクターを訓練できます。	96400	
+d3820	Select the sort of creation you want to make. Then press the 'OK' button. Each creation uses up some of your essence.	作りたい創造体の種類を選び、「OK」ボタンを押してください。創造体を作るたびにエッセンスを消費します。	964b8:r	
+d38a0	You can then buy upgrades for your fyora, like higher stats and new abilities. These increase its essence cost. When you are ready to make it, press the 'OK' button again.	その後、能力値の上昇や新しい能力など、フィオラの強化を購入できます。強化するほどエッセンスの消費量が増えます。作る準備ができたら、もう一度「OK」ボタンを押してください。	96535:r	
+d3950	Press this button to make a creation.	このボタンを押すと、創造体を作れます。	96590	
+d3978	Too many lines in mouseover text.	マウスオーバーテキストの行数が多すぎる。	38d0,39e2,3a9e,3c9f,3de1,4174,4268,4396,4443,44d0,45f8,469f,4763,47c8,485b,48d5,4960,4a4c,4ace,4b5c,4c18,4ced,4dc2,4e49,4ecb,4f4d,4fae,5020,5092,5118,51e2,5248,52db,5379,53da,544c,54df,5562,55c8,17e5e,17efb,1ad83,1b412,1b52b,1b5c2,1dd4f,1e20f,1e2f9,1e3bd,1e4a5,1e504,1e63b,1e71f,1e7da,1e87c,1e8f0,1e9d8,1ea37,1eb1f,1ebe4,1ec43,1ed2d,1f5b6,1f6b5,1f7ec,20147,20250,22485,228a8,2293e,22a33,22b1a,22bcb,22c6b,22dbf,22f02,22fc0,23075,2385b,23909,2397d,23a1a,23a9b,23b76,23c22,23c94,23d31,23db2,23e92,23f40,23fb2,2404f,240d0,241b2,2425e,242d0,2436d,243ee,24a0d,24ad0,24b5f,24cb8,24d85,24e14,25293,25335,25434,254ef,2558b,25688,25777,2582f,258e4,25a16,25b42,25d77,25deb,25e79,4ad47,4adc0,4bc37,4bdb7,4bf7c,4c0b5,4c16f,4c185,4c268,4c27b,4c314,4c436,4c527,4c600,4c79a,4cb3a,4d0a2,4d32f,4d60a,4d683,6e6fe,6f554,6f644,6fc36,70859,70948,70a3d,70b1c,7113b,713ab,71524,7165c,718d4,71a21,71b7c,71e01,72829,7316c,73276,73315,734e6,73589,73755,74157,7425e,7438a,7450a,7465e,96b16,96bed,96d62	
+d3a28	.jpg	.jpg	97dcf,97de1+4	
+d3af0	This destination is too far away. Please try to move somewhere closer to where you are.	目的地が遠すぎる。今いる場所にもっと近いところへ移動すること。	9c975	
+d3b48	Unable to initialize SDL.	Unable to initialize SDL.	9de55	
+d3b70	Geneforge was unable to load any of the graphics. The game is unable to locate the files on the hard drive. Uninstall Geneforge and download a fresh copy using the account you'll use to play the game. If this doesn't help, you can contact us at support@spiderwebsoftware.com.	Geneforge was unable to load any of the graphics. The game is unable to locate the files on the hard drive. Uninstall Geneforge and download a fresh copy using the account you'll use to play the game. If this doesn't help, you can contact us at support@spiderwebsoftware.com.	9e55a	
+d3c88	GENEFORGE ERROR	GENEFORGE ERROR	9e553	
+e2a5f	Fire	炎	=f	
+e2a6e	Curse	呪い	=f	
+e2a7d	Ice	冷気	=f	
+e2a8c	Acid	酸	=f	
+e2a9b	Blessing	祝福	=f	
+e2af0	Physical	物理	=f	
+e2aff	Energy	エネルギー	=f	
+e2b0e	Fire	炎	=f	
+e2b1d	Curse	呪い	=f	
+e2b2c	Poison	毒	=f	
+e2b3b	Acid	酸	=f	
+e2b4a	Cold	冷気	=f	
+e2b59	Mental	精神	=f	
+e2b68	Stun	気絶	=f	
+e2b77	Unblockable	防御不能	=f	
+e2cc0	Select an item to pick it up. Then move it to where you want it to go.	アイテムを選ぶと持ち上げます。置きたい場所へ動かしてください。	=200	
+e2ec0	Select the items to sell. |Select again to cancel sale. |Press 'OK' button to sell items.	売るアイテムを選んでください。|もう一度選ぶと取り消します。|「OK」ボタンを押すと売却します。	=100	
+e3050	Shaper	シェイパー	=14	
+e3064	Guardian	ガーディアン	=14	
+e3078	Agent	エージェント	=14	
+e30ce	Use Ability	能力を使う	=1e	
+e30ec	See Stats/Train	能力値/訓練	=1e	
+e310a	Inventory	持ち物	=1e	
+e3128	World Map	世界地図	=1e	
+e3146	Get Item	アイテムを拾う	=1e	
+e3164	Journal	日誌	=1e	
+e3182	Start Combat	戦闘開始	=1e	
+e31a0	End Combat	戦闘終了	=1e	
+e31be	Quick Use Slot 1	クイック使用1	=1e	
+e31dc	Quick Use Slot 2	クイック使用2	=1e	
+e31fa	Quick Use Slot 3	クイック使用3	=1e	
+e3218	Quick Use Slot 4	クイック使用4	=1e	
+e3236	Quick Use Slot 5	クイック使用5	=1e	
+e3254	Quick Use Slot 6	クイック使用6	=1e	
+e3272	Quick Use Slot 7	クイック使用7	=1e	
+e3290	Quick Use Slot 8	クイック使用8	=1e	
+e32cc	Instructions	説明書	=1e	
+e3326	Switch Default Weapon	既定の武器を切り替え	=1e	
+e3362	Quick Save	クイックセーブ	=1e	
+e3380	Quick Load	クイックロード	=1e	
+e339e	Wait	待機	=1e	
+e33bc	Select Char 1	キャラ1を選択	=1e	
+e33da	Select Char 2	キャラ2を選択	=1e	
+e33f8	Select Char 3	キャラ3を選択	=1e	
+e3416	Select Char 4	キャラ4を選択	=1e	
+e3434	Select Char 5	キャラ5を選択	=1e	
+e3452	Select Char 6	キャラ6を選択	=1e	
+e3470	Select Char 7	キャラ7を選択	=1e	
+e348e	Select Char 8	キャラ8を選択	=1e	
+e379a	Show/Hide Text Console	テキストコンソール表示切替	=1e	
+e3a90	Have to Learn Fast	詰め込み学習	=100	
+e3c28	No More Pencils	鉛筆よ、さらば	=100	
+e3dc0	The Obedient	従順なる者	=100	
+e3f58	The Vengeful	復讐する者	=100	
+e40f0	The Secret	秘密	=100	
+e4288	Tend Toward Justice	正義への傾倒	=100	
+e4420	Your Service is Welcomed	歓迎される奉仕	=100	
+e45b8	Turn Traitor	寝返り	=100	
+e4750	A New King Rises	新たな王の誕生	=100	
+e48e8	Taking the Opportunity	好機の掌握	=100	
+e4a80	Finishing What Others Started	やり残しの後始末	=100	
+e4c18	Return to Terrestia	テレスティアへの帰還	=100	
+e4db0	Bold Escape	大胆な脱出	=100	
+e4f48	Amazing Escape	驚異の脱出	=100	
+e50e0	Path of the Pacifist	平和主義者の道	=100	
+e5278	I Walk Alone	孤高の道	=100	
+e5410	Traps 101	罠入門	=100	
+e55a8	The Traitor	裏切り者	=100	
+e5740	A Sad Tale Ends	悲しき物語の終わり	=100	
+e58d8	Source of the Infection	感染源	=100	
+e5a70	Novice Explorer	駆け出しの探検家	=100	
+e5c08	Experienced Explorer	熟練の探検家	=100	
+e5da0	Linguist Under Pressure	窮地の言語学者	=100	
+e5f38	The Inner Crypt	奥の墓所	=100	
+e60d0	Royal Sampler	王者のそろい踏み	=100	
+e6268	Came to Get Rich	一攫千金	=100	
+e6400	History Lesson	歴史の授業	=100	
+e6598	Claim the Mines	鉱山の制圧	=100	
+e6730	Idle Enjoyment	暇つぶし	=100	
+e68c8	Promising Research	有望な研究	=100	
+e2bc0	Select an item to pick it up. Then move it to where you want it to go.	アイテムを選ぶと持ち上げます。置きたい場所へ動かしてください。	=100	

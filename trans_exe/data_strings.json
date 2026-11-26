@@ -1,0 +1,488 @@
+[
+{
+"rva": "e2a5f",
+"en": "Fire",
+"ja": "炎",
+"size": 15
+},
+{
+"rva": "e2a6e",
+"en": "Curse",
+"ja": "呪い",
+"size": 15
+},
+{
+"rva": "e2a7d",
+"en": "Ice",
+"ja": "冷気",
+"size": 15
+},
+{
+"rva": "e2a8c",
+"en": "Acid",
+"ja": "酸",
+"size": 15
+},
+{
+"rva": "e2a9b",
+"en": "Blessing",
+"ja": "祝福",
+"size": 15
+},
+{
+"rva": "e2af0",
+"en": "Physical",
+"ja": "物理",
+"size": 15
+},
+{
+"rva": "e2aff",
+"en": "Energy",
+"ja": "エネルギー",
+"size": 15
+},
+{
+"rva": "e2b0e",
+"en": "Fire",
+"ja": "炎",
+"size": 15
+},
+{
+"rva": "e2b1d",
+"en": "Curse",
+"ja": "呪い",
+"size": 15
+},
+{
+"rva": "e2b2c",
+"en": "Poison",
+"ja": "毒",
+"size": 15
+},
+{
+"rva": "e2b3b",
+"en": "Acid",
+"ja": "酸",
+"size": 15
+},
+{
+"rva": "e2b4a",
+"en": "Cold",
+"ja": "冷気",
+"size": 15
+},
+{
+"rva": "e2b59",
+"en": "Mental",
+"ja": "精神",
+"size": 15
+},
+{
+"rva": "e2b68",
+"en": "Stun",
+"ja": "気絶",
+"size": 15
+},
+{
+"rva": "e2b77",
+"en": "Unblockable",
+"ja": "防御不能",
+"size": 15
+},
+{
+"rva": "e2cc0",
+"en": "Select an item to pick it up. Then move it to where you want it to go.",
+"ja": "アイテムを選ぶと持ち上げます。置きたい場所へ動かしてください。",
+"size": 512
+},
+{
+"rva": "e2ec0",
+"en": "Select the items to sell. |Select again to cancel sale. |Press 'OK' button to sell items.",
+"ja": "売るアイテムを選んでください。|もう一度選ぶと取り消します。|「OK」ボタンを押すと売却します。",
+"size": 256
+},
+{
+"rva": "e3050",
+"en": "Shaper",
+"ja": "シェイパー",
+"size": 20
+},
+{
+"rva": "e3064",
+"en": "Guardian",
+"ja": "ガーディアン",
+"size": 20
+},
+{
+"rva": "e3078",
+"en": "Agent",
+"ja": "エージェント",
+"size": 20
+},
+{
+"rva": "e30ce",
+"en": "Use Ability",
+"ja": "能力を使う",
+"size": 30
+},
+{
+"rva": "e30ec",
+"en": "See Stats/Train",
+"ja": "能力値/訓練",
+"size": 30
+},
+{
+"rva": "e310a",
+"en": "Inventory",
+"ja": "持ち物",
+"size": 30
+},
+{
+"rva": "e3128",
+"en": "World Map",
+"ja": "世界地図",
+"size": 30
+},
+{
+"rva": "e3146",
+"en": "Get Item",
+"ja": "アイテムを拾う",
+"size": 30
+},
+{
+"rva": "e3164",
+"en": "Journal",
+"ja": "日誌",
+"size": 30
+},
+{
+"rva": "e3182",
+"en": "Start Combat",
+"ja": "戦闘開始",
+"size": 30
+},
+{
+"rva": "e31a0",
+"en": "End Combat",
+"ja": "戦闘終了",
+"size": 30
+},
+{
+"rva": "e31be",
+"en": "Quick Use Slot 1",
+"ja": "クイック使用1",
+"size": 30
+},
+{
+"rva": "e31dc",
+"en": "Quick Use Slot 2",
+"ja": "クイック使用2",
+"size": 30
+},
+{
+"rva": "e31fa",
+"en": "Quick Use Slot 3",
+"ja": "クイック使用3",
+"size": 30
+},
+{
+"rva": "e3218",
+"en": "Quick Use Slot 4",
+"ja": "クイック使用4",
+"size": 30
+},
+{
+"rva": "e3236",
+"en": "Quick Use Slot 5",
+"ja": "クイック使用5",
+"size": 30
+},
+{
+"rva": "e3254",
+"en": "Quick Use Slot 6",
+"ja": "クイック使用6",
+"size": 30
+},
+{
+"rva": "e3272",
+"en": "Quick Use Slot 7",
+"ja": "クイック使用7",
+"size": 30
+},
+{
+"rva": "e3290",
+"en": "Quick Use Slot 8",
+"ja": "クイック使用8",
+"size": 30
+},
+{
+"rva": "e32cc",
+"en": "Instructions",
+"ja": "説明書",
+"size": 30
+},
+{
+"rva": "e3326",
+"en": "Switch Default Weapon",
+"ja": "既定の武器を切り替え",
+"size": 30
+},
+{
+"rva": "e3362",
+"en": "Quick Save",
+"ja": "クイックセーブ",
+"size": 30
+},
+{
+"rva": "e3380",
+"en": "Quick Load",
+"ja": "クイックロード",
+"size": 30
+},
+{
+"rva": "e339e",
+"en": "Wait",
+"ja": "待機",
+"size": 30
+},
+{
+"rva": "e33bc",
+"en": "Select Char 1",
+"ja": "キャラ1を選択",
+"size": 30
+},
+{
+"rva": "e33da",
+"en": "Select Char 2",
+"ja": "キャラ2を選択",
+"size": 30
+},
+{
+"rva": "e33f8",
+"en": "Select Char 3",
+"ja": "キャラ3を選択",
+"size": 30
+},
+{
+"rva": "e3416",
+"en": "Select Char 4",
+"ja": "キャラ4を選択",
+"size": 30
+},
+{
+"rva": "e3434",
+"en": "Select Char 5",
+"ja": "キャラ5を選択",
+"size": 30
+},
+{
+"rva": "e3452",
+"en": "Select Char 6",
+"ja": "キャラ6を選択",
+"size": 30
+},
+{
+"rva": "e3470",
+"en": "Select Char 7",
+"ja": "キャラ7を選択",
+"size": 30
+},
+{
+"rva": "e348e",
+"en": "Select Char 8",
+"ja": "キャラ8を選択",
+"size": 30
+},
+{
+"rva": "e379a",
+"en": "Show/Hide Text Console",
+"ja": "テキストコンソール表示切替",
+"size": 30
+},
+{
+"rva": "e3a90",
+"en": "Have to Learn Fast",
+"ja": "詰め込み学習",
+"size": 256
+},
+{
+"rva": "e3c28",
+"en": "No More Pencils",
+"ja": "鉛筆よ、さらば",
+"size": 256
+},
+{
+"rva": "e3dc0",
+"en": "The Obedient",
+"ja": "従順なる者",
+"size": 256
+},
+{
+"rva": "e3f58",
+"en": "The Vengeful",
+"ja": "復讐する者",
+"size": 256
+},
+{
+"rva": "e40f0",
+"en": "The Secret",
+"ja": "秘密",
+"size": 256
+},
+{
+"rva": "e4288",
+"en": "Tend Toward Justice",
+"ja": "正義への傾倒",
+"size": 256
+},
+{
+"rva": "e4420",
+"en": "Your Service is Welcomed",
+"ja": "歓迎される奉仕",
+"size": 256
+},
+{
+"rva": "e45b8",
+"en": "Turn Traitor",
+"ja": "寝返り",
+"size": 256
+},
+{
+"rva": "e4750",
+"en": "A New King Rises",
+"ja": "新たな王の誕生",
+"size": 256
+},
+{
+"rva": "e48e8",
+"en": "Taking the Opportunity",
+"ja": "好機の掌握",
+"size": 256
+},
+{
+"rva": "e4a80",
+"en": "Finishing What Others Started",
+"ja": "やり残しの後始末",
+"size": 256
+},
+{
+"rva": "e4c18",
+"en": "Return to Terrestia",
+"ja": "テレスティアへの帰還",
+"size": 256
+},
+{
+"rva": "e4db0",
+"en": "Bold Escape",
+"ja": "大胆な脱出",
+"size": 256
+},
+{
+"rva": "e4f48",
+"en": "Amazing Escape",
+"ja": "驚異の脱出",
+"size": 256
+},
+{
+"rva": "e50e0",
+"en": "Path of the Pacifist",
+"ja": "平和主義者の道",
+"size": 256
+},
+{
+"rva": "e5278",
+"en": "I Walk Alone",
+"ja": "孤高の道",
+"size": 256
+},
+{
+"rva": "e5410",
+"en": "Traps 101",
+"ja": "罠入門",
+"size": 256
+},
+{
+"rva": "e55a8",
+"en": "The Traitor",
+"ja": "裏切り者",
+"size": 256
+},
+{
+"rva": "e5740",
+"en": "A Sad Tale Ends",
+"ja": "悲しき物語の終わり",
+"size": 256
+},
+{
+"rva": "e58d8",
+"en": "Source of the Infection",
+"ja": "感染源",
+"size": 256
+},
+{
+"rva": "e5a70",
+"en": "Novice Explorer",
+"ja": "駆け出しの探検家",
+"size": 256
+},
+{
+"rva": "e5c08",
+"en": "Experienced Explorer",
+"ja": "熟練の探検家",
+"size": 256
+},
+{
+"rva": "e5da0",
+"en": "Linguist Under Pressure",
+"ja": "窮地の言語学者",
+"size": 256
+},
+{
+"rva": "e5f38",
+"en": "The Inner Crypt",
+"ja": "奥の墓所",
+"size": 256
+},
+{
+"rva": "e60d0",
+"en": "Royal Sampler",
+"ja": "王者のそろい踏み",
+"size": 256
+},
+{
+"rva": "e6268",
+"en": "Came to Get Rich",
+"ja": "一攫千金",
+"size": 256
+},
+{
+"rva": "e6400",
+"en": "History Lesson",
+"ja": "歴史の授業",
+"size": 256
+},
+{
+"rva": "e6598",
+"en": "Claim the Mines",
+"ja": "鉱山の制圧",
+"size": 256
+},
+{
+"rva": "e6730",
+"en": "Idle Enjoyment",
+"ja": "暇つぶし",
+"size": 256
+},
+{
+"rva": "e68c8",
+"en": "Promising Research",
+"ja": "有望な研究",
+"size": 256
+},
+{
+"rva": "e2bc0",
+"en": "Select an item to pick it up. Then move it to where you want it to go.",
+"ja": "アイテムを選ぶと持ち上げます。置きたい場所へ動かしてください。",
+"size": 256
+}
+]

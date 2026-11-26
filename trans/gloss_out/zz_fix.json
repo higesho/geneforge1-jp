@@ -1,0 +1,132 @@
+[
+{
+"en": "Pylon",
+"ja": "パイロン",
+"keep": true
+},
+{
+"en": "Crypt Pylon",
+"ja": "墓所のパイロン",
+"keep": true
+},
+{
+"en": "Support Pylon",
+"ja": "補助パイロン",
+"keep": true
+},
+{
+"en": "Stone Pylon",
+"ja": "石のパイロン",
+"keep": true
+},
+{
+"en": "Strange Pylon",
+"ja": "奇妙なパイロン",
+"keep": true
+},
+{
+"en": "Old Pylon",
+"ja": "古いパイロン",
+"keep": true
+},
+{
+"en": "Build Blessing Pylon",
+"ja": "祝福のパイロン建造",
+"keep": true
+},
+{
+"en": "At level 6, gain Build Healing Pylon:",
+"ja": "レベル6で治癒のパイロン建造を習得：",
+"keep": true
+},
+{
+"en": "At level 6, gain Build Temporal Pylon:",
+"ja": "レベル6で時のパイロン建造を習得：",
+"keep": true
+},
+{
+"en": "At level 6, gain Inferno Turret:",
+"ja": "レベル6で業火の砲台を習得：",
+"keep": true
+},
+{
+"en": "Build Freezing Turret",
+"ja": "凍結砲台建造",
+"keep": true
+},
+{
+"en": "Build Snare Turret",
+"ja": "捕縛砲台建造",
+"keep": true
+},
+{
+"en": "Turret Craft",
+"ja": "砲台製作",
+"keep": true
+},
+{
+"en": "Sofya Smithy",
+"ja": "ソフィアの鍛冶屋",
+"keep": true
+},
+{
+"en": "Spawner Spray",
+"ja": "スポナーの噴射",
+"keep": true
+},
+{
+"en": "Spawner's Lair",
+"ja": "スポナーの巣",
+"keep": true
+},
+{
+"en": "Blade",
+"ja": "ブレイド",
+"keep": false
+},
+{
+"en": "pet",
+"ja": "使い魔",
+"keep": true
+},
+{
+"en": "pets",
+"ja": "使い魔",
+"keep": true
+},
+{
+"en": "action points",
+"ja": "行動ポイント",
+"keep": true
+},
+{
+"en": "Action Points",
+"ja": "行動ポイント",
+"keep": true
+},
+{
+"en": "commons",
+"ja": "平民",
+"keep": true
+},
+{
+"en": "spawners",
+"ja": "スポナー",
+"keep": true
+},
+{
+"en": "lockpicks",
+"ja": "解錠道具",
+"keep": true
+},
+{
+"en": "Blademaster",
+"ja": "ブレードマスター",
+"keep": true
+},
+{
+"en": "Shadowwalker",
+"ja": "シャドウウォーカー",
+"keep": true
+}
+]
