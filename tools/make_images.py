@@ -225,6 +225,32 @@ def render(name, src_dir):
         mask, size = text_mask(img.size, t)
         apply_style(img, mask, STYLES[t['style']])
         print('   %-28s %2dpx' % ('/'.join(t['lines']), size))
+    # ('restore', box, thr, grow): put back original pixels darker than thr (plus a grow-pixel
+    # border) inside box, e.g. a black-outlined arrow that crosses a redrawn label
+    if spec.get('restore'):
+        orig = np.array(src.convert('RGBA'))
+        arr = np.array(img)
+        for op in spec['restore']:
+            if op[0] == 'poly':   # ('poly', [(x, y), ...]): original pixels inside the polygon
+                m = np.zeros(arr.shape[:2], np.uint8)
+                cv2.fillPoly(m, [np.array(op[1], np.int32)], 1)
+                arr[m > 0] = orig[m > 0]
+                continue
+            _, (x0, y0, x1, y1), thr, grow = op
+            m = np.zeros(arr.shape[:2], np.uint8)
+            m[y0:y1, x0:x1] = (orig[y0:y1, x0:x1, :3].mean(axis=2) < thr).astype(np.uint8)
+            # keep only big connected parts (the arrow), not the dark edges of the old letters
+            n, lab, stats, _ = cv2.connectedComponentsWithStats(m, connectivity=8)
+            keep = [i for i in range(1, n) if stats[i, cv2.CC_STAT_HEIGHT] >= 20]
+            m = np.isin(lab, keep).astype(np.uint8)
+            if grow:
+                m = cv2.dilate(m, np.ones((3, 3), np.uint8), iterations=grow)
+            m[:y0] = 0
+            m[y1:] = 0
+            m[:, :x0] = 0
+            m[:, x1:] = 0
+            arr[m > 0] = orig[m > 0]
+        img = Image.fromarray(arr, 'RGBA')
     if src.mode != 'RGBA':
         img = img.convert(src.mode)
     return src, img

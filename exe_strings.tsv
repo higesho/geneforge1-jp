@@ -113,6 +113,7 @@ caf40	Quest Advanced: %s	クエスト進展: %s	ff71
 caf78	Now Entering: %s.	%sに入った。	11e59	
 cafc0	Autosave	オートセーブ	124a7,7862e	
 cafd0	Autosave: Done.	オートセーブ: 完了。	124b8	
+cafe0	Autosave: Left zone in combat mode. Couldn't autosave.	オートセーブ: 戦闘中にエリアを出たため、オートセーブできなかった。	1248f	
 cb020	Leave Zone: You can't leave the zone until all of your creations are standing near you.	エリア移動: 創造体が全員近くにいないと、このエリアを離れられない。	12851	
 cb0d0	 assigned to full group.	は満員のグループに割り当てられた。	137d1,13944,13c18	
 cb1b0	. This entry is already in your codex.	。この項目はすでに図鑑にある。	140a9	
@@ -664,6 +665,7 @@ d0bf0	Attack: This target is not visible to you.	攻撃: この対象は見え�
 d0c20	You need to select an empty space to target this ability.	この能力の対象には空いている場所を選ぶ必要がある。	7b9b5	
 d0c60	Use Ability: You need to select an empty space to use this ability.	能力を使う: この能力を使うには空いている場所を選ぶ必要がある。	7c323	
 d0ca8	Use Ability: You can't see this target spot.	能力を使う: その場所は見えない。	7c3d3	
+d0cd8	Use Ability: This target spot is out of range.	能力を使う: その場所は射程外だ。	7c49b	
 d0d08	You can only teleport to spaces you have a clear path to.	テレポートできるのは、さえぎるものなく行ける場所だけだ。	7c55a	
 d0d50	Move: You can't move when targeting an ability. (Press Escape to cancel the ability.)	移動: 能力の対象を選んでいる間は移動できない。（Escapeキーで能力を取り消せる。）	7c27d	
 d0da8	Move: You can't move until your ability is completed.	移動: 能力が終わるまで移動できない。	7c1c4	

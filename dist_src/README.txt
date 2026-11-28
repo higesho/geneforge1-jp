@@ -9,9 +9,8 @@ Spiderweb Software の RPG「Geneforge 1 - Mutagen」（Steam 版）を日本語
 
 ■ 対応しているゲーム
   Steam 版 Geneforge 1 - Mutagen（v1.0.4）に対応しています。
-  GOG 版など他のストアの版では動作を確認していません。
+  GOG 版と Epic 版には、今のところ対応していません。
   対応できない版では日本語化を自動で止め、英語のまま普通に起動します。
-  他のストアの版で試した方は、動いたかどうかを geneforge_jp\geneforge_jp.log を添えて GitHub の Issues でお知らせください。
 
 
 ■ インストール
