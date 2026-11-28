@@ -324,8 +324,8 @@ cd444	Record	記録	2bf3f
 cd458	Geneforge Instructions	ジーンフォージの遊び方	2d2fd	
 cd470	Your Journal	日誌	2d296	
 cd480	Journal	日誌	2d3bd	
-cd488	Special Items	特別なアイテム	2d438	
-cd498	Current Quests	進行中のクエスト	2d4a0	
+cd488	Special Items	特別な品	2d438	
+cd498	Current Quests	クエスト	2d4a0	
 cd4a8	Codex	図鑑	2d54f	
 cd4b0	Select a topic to the left.	左の項目を選んでください。	2d6e1	
 cd4d0	[Empty]	［空］	2d855	
@@ -334,7 +334,7 @@ cd4e0	Geneforge Settings	ジーンフォージの設定	2e828
 cd4f8	Customize Keyboard	キー設定	2e842	
 cd510	Gameplay Settings	ゲームプレイ設定	2e92b	
 cd528	Difficulty:	難易度:	2e937	
-cd538	Load a saved game to change this.	変更するにはセーブデータをロードしてください。	2e951	
+cd538	Load a saved game to change this.	ロード後に変更できます。	2e951	
 cd55c	Casual	カジュアル	2e9b3	
 cd564	Normal	ノーマル	2e9a2	
 cd570	Veteran	ベテラン	2e991	
@@ -378,7 +378,7 @@ cda00	All locations you have learned about are displayed on the map. Drag the ma
 cda60	You won't be able to travel to all locations until you purchase Geneforge.	ジーンフォージを購入するまで、すべての場所には移動できません。	30846	
 cdab0	Select screen to skip intro.	画面クリックでスキップ	31872,31880+10,31868+18,3188d+1c	
 cdad0	Select screen to continue.	画面をクリックすると続きます。	31c04	
-cdc28	Quicksave (F4 to load)	クイックセーブ（F4でロード）	7a5df	
+cdc28	Quicksave (F4 to load)	クイックセーブ(F4でロード)	7a5df	
 cdc40	Quicksave: Done. (Press F4 to load Quicksave game.)	クイックセーブ: 完了。（F4キーでクイックセーブをロードします。）	7a5eb	
 cdd00	Save Error: Couldn't write to file. Try saving in a different slot. Error 1.	セーブエラー: ファイルに書き込めなかった。別のスロットにセーブし直すこと。エラー1。	33b2a	
 cdda8	Save Error: Couldn't open data file.	セーブエラー: データファイルを開けなかった。	33bd2	
@@ -811,7 +811,7 @@ e3434	Select Char 5	キャラ5を選択	=1e
 e3452	Select Char 6	キャラ6を選択	=1e	
 e3470	Select Char 7	キャラ7を選択	=1e	
 e348e	Select Char 8	キャラ8を選択	=1e	
-e379a	Show/Hide Text Console	テキストコンソール表示切替	=1e	
+e379a	Show/Hide Text Console	コンソール表示切替	=1e	
 e3a90	Have to Learn Fast	詰め込み学習	=100	
 e3c28	No More Pencils	鉛筆よ、さらば	=100	
 e3dc0	The Obedient	従順なる者	=100	

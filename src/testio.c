@@ -59,6 +59,67 @@ static char g_cmds[256][300];
 static int g_ncmd, g_icmd, g_wait, g_frame, g_batch;
 static int g_mx = -1, g_my = -1, g_btnHeld;
 
+// every distinct string the game draws, once, to drawn.txt ("<font code>\t<bytes as drawn>")
+static unsigned long long g_drawnSeen[1 << 16];
+static void test_log_drawn(const char *str, int code)
+{
+    unsigned long long h = 1469598103934665603ULL;
+    const unsigned char *p;
+    unsigned slot;
+    char path[MAX_PATH];
+    FILE *f;
+    for (p = (const unsigned char *)str; *p; p++)
+        h = (h ^ *p) * 1099511628211ULL;
+    h ^= (unsigned long long)(unsigned short)code << 48;
+    if (!h)
+        h = 1;
+    for (slot = (unsigned)h & 0xffff;; slot = (slot + 1) & 0xffff)
+    {
+        if (g_drawnSeen[slot] == h)
+            return;
+        if (!g_drawnSeen[slot])
+            break;
+    }
+    g_drawnSeen[slot] = h;
+    _snprintf(path, sizeof path, "%s\\drawn.txt", g_dataDir);
+    f = fopen(path, "ab");
+    if (f)
+    {
+        fprintf(f, "%d\t%s\n", code, str);
+        fclose(f);
+    }
+}
+
+static void test_log_overflow(const char *str, int code, int mode, int need, int have)
+{
+    /* once per string: same hash table as drawn.txt, keyed with a different code */
+    static unsigned long long seen[4096];
+    unsigned long long h = 1469598103934665603ULL ^ (unsigned)mode;
+    const unsigned char *p;
+    unsigned slot;
+    char path[MAX_PATH];
+    FILE *f;
+    for (p = (const unsigned char *)str; *p; p++)
+        h = (h ^ *p) * 1099511628211ULL;
+    if (!h)
+        h = 1;
+    for (slot = (unsigned)h & 4095;; slot = (slot + 1) & 4095)
+    {
+        if (seen[slot] == h)
+            return;
+        if (!seen[slot])
+            break;
+    }
+    seen[slot] = h;
+    _snprintf(path, sizeof path, "%s\\overflow.txt", g_dataDir);
+    f = fopen(path, "ab");
+    if (f)
+    {
+        fprintf(f, "%d\tm%d\t%d>%d\t%s\n", code, mode, need, have, str);
+        fclose(f);
+    }
+}
+
 static void t_shot(const char *file)
 {
     void *ren = *(void **)VA(A_RENDERER);

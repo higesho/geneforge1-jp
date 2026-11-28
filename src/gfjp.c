@@ -510,6 +510,11 @@ static void draw_line(const BYTE *font, Unit *u, int n, int x, int y, int r, int
 #define MAX_UNITS 4096
 static Unit g_units[MAX_UNITS];
 
+#ifdef GFJP_TEST
+static void test_log_drawn(const char *str, int code);
+static void test_log_overflow(const char *str, int code, int mode, int need, int have);
+#endif
+
 static void __fastcall my_draw_text(void *ctx, uint64_t rc, const char *str, int mode, int code, int r, int g, int b)
 {
     short top = (short)(rc & 0xffff), left = (short)(rc >> 16), bottom = (short)(rc >> 32), right = (short)(rc >> 48);
@@ -524,6 +529,9 @@ static void __fastcall my_draw_text(void *ctx, uint64_t rc, const char *str, int
     b = (short)b;
     if (!str || !*str)
         return;
+#ifdef GFJP_TEST
+    test_log_drawn(str, code);
+#endif
     font = font_for_code(code, &lh);
     *(const BYTE **)VA(A_CUR_FONT) = font;
     *(short *)VA(A_LINE_ACC) = (short)lh;
@@ -543,10 +551,21 @@ static void __fastcall my_draw_text(void *ctx, uint64_t rc, const char *str, int
         int w = n ? u[n - 1].x + u[n - 1].w : 0;
         int x = (left + right) / 2 - w / 2 + 2;
         int y = (bottom - lh + top) / 2 + 2;
+#ifdef GFJP_TEST
+        if (w > right - left)
+            test_log_overflow(str, code, 1, w, right - left);
+#endif
         draw_line(font, u, n, x, y, r, g, b);
     }
     else if (mode == 2)
+    {
+#ifdef GFJP_TEST
+        int w = n ? u[n - 1].x + u[n - 1].w : 0;
+        if (right > left && w > right - left)
+            test_log_overflow(str, code, 2, w, right - left);
+#endif
         draw_line(font, u, n, left + 2, top + 2, r, g, b);
+    }
     else if (mode == 0)
     {
         int maxw = right - left - 6;
@@ -581,7 +600,13 @@ static void __fastcall my_draw_text(void *ctx, uint64_t rc, const char *str, int
                     draw_line(font, u + start, e - start, left + 2, y, r, g, b);
             }
             if (next >= n)
+            {
+#ifdef GFJP_TEST
+                if (bottom > top && y + lh > bottom + 2)
+                    test_log_overflow(str, code, 0, y + lh - top, bottom - top);
+#endif
                 break;
+            }
             y += lh;
             *(short *)VA(A_LINE_ACC) = (short)(*(short *)VA(A_LINE_ACC) + lh);
             start = next;

@@ -52,6 +52,13 @@ def main(argv):
     # the label list comes from the candidates (cat "map label"); the translation from any entry
     cand = json.load(open(gpath.replace('glossary.json', 'glossary_candidates.json'), encoding='utf-8'))
     label = {c['en']: anyc[c['en']] for c in cand if c.get('cat') == 'map label' and c['en'] in anyc}
+    # labels the candidate list filed under another category (or with another meaning:
+    # the map label "Pool" is a pool of water, not the scout Pool)
+    xp = gpath.replace('glossary.json', 'scen_labels_extra.json')
+    try:
+        label.update(json.load(open(xp, encoding='utf-8')))
+    except FileNotFoundError:
+        pass
     n = d[0] | d[1] << 8
     errors = 0
     done_z = 0
