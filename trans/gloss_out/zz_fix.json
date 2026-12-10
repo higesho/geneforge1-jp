@@ -128,5 +128,15 @@
 "en": "Shadowwalker",
 "ja": "シャドウウォーカー",
 "keep": true
+},
+{
+"en": "At Level 6, gain Recovery:",
+"ja": "レベル6で回復を習得：",
+"keep": true
+},
+{
+"en": "At level 6, gain Recovery:",
+"ja": "レベル6で回復を習得：",
+"keep": true
 }
 ]

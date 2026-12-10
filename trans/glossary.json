@@ -3542,7 +3542,7 @@
 },
 {
 "en": "At Level 6, gain Recovery:",
-"ja": "レベル6で復調を習得：",
+"ja": "レベル6で回復を習得：",
 "keep": true,
 "cat": "skill"
 },
@@ -3710,7 +3710,7 @@
 },
 {
 "en": "At level 6, gain Recovery:",
-"ja": "レベル6で復調を習得：",
+"ja": "レベル6で回復を習得：",
 "keep": true,
 "cat": "skill"
 },
